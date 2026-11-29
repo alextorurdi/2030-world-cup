@@ -1,0 +1,818 @@
+{
+  "meta": {
+    "title": "Montserrat · The 211 Files",
+    "description": "Montserrat in The 211 Files: country, football origins, competitions, clubs, national-team history, historical XI, records, stadiums and the road to 2030.",
+    "source": {
+      "label": "Supplied Montserrat thread export",
+      "file": "Montserrat.docx",
+      "imageCount": 82
+    },
+    "sourceNote": "The supplied DOCX contains the complete thread and 82 direct X-media images. All source files retain their original X-media filenames and extensions."
+  },
+  "hero": {
+    "series": "THE 211 FILES",
+    "fileNumber": "#021",
+    "country": "Montserrat",
+    "flag": "🇲🇸",
+    "association": "Montserrat Football Association (MFA)",
+    "founded": "1994",
+    "fifa": "1996",
+    "confederation": "CONCACAF",
+    "status": "Eligible",
+    "statusClass": "active",
+    "worldCupAppearances": "0",
+    "bestRecords": [
+      "Gold Cup: Preliminary Round, 2021",
+      "Nations League: League B"
+    ],
+    "hashtag": "#From211to1",
+    "logo": "../assets/logos/concacaf/021.png",
+    "fallbackLogo": "../assets/montserrat/source/HX-zSsZWUAAeBnt.jpg"
+  },
+  "sections": [
+    {
+      "id": "country",
+      "number": "1",
+      "title": "Country",
+      "subtitle": "The Emerald Isle of the Caribbean",
+      "entries": [
+        {
+          "paragraphs": [
+            "Montserrat is a 102 km² volcanic island in the Lesser Antilles. A British Overseas Territory with only 4,386 inhabitants at the 2023 census, the Emerald Isle of the Caribbean blends Afro-Caribbean culture with an unusually strong Irish colonial legacy."
+          ],
+          "images": [
+            "../assets/montserrat/source/HX-0MjpWQAAw-r4.jpg",
+            "../assets/montserrat/source/HX-0M7JW4AAKAmN.jpg",
+            "../assets/montserrat/source/HX-0NNyXsAAyE41.jpg",
+            "../assets/montserrat/source/HX-0NkRWUAE4pX_.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "recent-history",
+      "number": "2",
+      "title": "Recent history",
+      "subtitle": "Colonial settlement, AIR Studios and a volcanic catastrophe",
+      "entries": [
+        {
+          "heading": "Indigenous island and colonial settlement",
+          "date": "1493–18th century",
+          "paragraphs": [
+            "Originally inhabited by Indigenous Caribbean peoples, the island was named Montserrat by Columbus in 1493. Anglo-Irish settlers arrived in 1632, establishing a plantation economy increasingly dependent on enslaved Africans."
+          ],
+          "images": [
+            "../assets/montserrat/source/HX-0wq0WoAAQ4nq.jpg"
+          ]
+        },
+        {
+          "heading": "British rule",
+          "date": "1783 onward",
+          "paragraphs": [
+            "After periods of French occupation, Montserrat returned definitively to British control in 1783. Slavery was abolished in 1834. The island later formed part of the Leeward Islands administration and joined the short-lived West Indies Federation in 1958."
+          ],
+          "images": [
+            "../assets/montserrat/source/HX-1GU3WoAANXe-.jpg"
+          ]
+        },
+        {
+          "heading": "The island remains British",
+          "date": "1962 onward",
+          "paragraphs": [
+            "When the West Indies Federation dissolved in 1962, Montserrat remained British rather than pursuing independence. A small tourism industry developed and George Martin's AIR Studios made the island internationally famous in the music world."
+          ],
+          "images": [
+            "../assets/montserrat/source/HX-1i8KXsAA9iWD.jpg"
+          ]
+        },
+        {
+          "heading": "Hurricane Hugo and Soufrière Hills",
+          "date": "1989–1995",
+          "paragraphs": [
+            "Hurricane Hugo devastated Montserrat in September 1989. Reconstruction was barely complete when the Soufrière Hills volcano awoke in July 1995, beginning a prolonged crisis that radically changed the island's geography, economy and population."
+          ],
+          "images": [
+            "../assets/montserrat/source/HX-1vlVWsAAM8fK.jpg"
+          ]
+        },
+        {
+          "heading": "Plymouth is abandoned",
+          "date": "1997",
+          "paragraphs": [
+            "The devastating eruptions of 1997 forced the abandonment of Plymouth and much of southern Montserrat. Thousands emigrated, particularly to the United Kingdom. Government offices relocated to Brades, while Plymouth became a modern-day buried capital."
+          ],
+          "images": [
+            "../assets/montserrat/source/HX-2AZqWgAANGr1.jpg"
+          ]
+        },
+        {
+          "heading": "Rebuilding in the north",
+          "paragraphs": [
+            "Montserrat remains a British Overseas Territory with an elected government and a British-appointed governor. Rebuilding continues in the north, while the overseas diaspora has become fundamental to the island's cultural and sporting identity."
+          ],
+          "images": [
+            "../assets/montserrat/source/HX-2NoBWwAAtelQ.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "football-origins",
+      "number": "3",
+      "title": "Football origins",
+      "subtitle": "Late development, volcanic disruption and a domestic game still seeking stability",
+      "entries": [
+        {
+          "heading": "A relatively late football culture",
+          "date": "Around the Second World War",
+          "paragraphs": [
+            "Unlike cricket, football took relatively long to establish itself in Montserrat. Its origins are usually placed around the Second World War, although the precise circumstances remain poorly documented."
+          ],
+          "images": [
+            "../assets/montserrat/source/HX-4ZQYXcAE2T4P.jpg"
+          ]
+        },
+        {
+          "heading": "The first representative evidence",
+          "date": "1949–1950",
+          "paragraphs": [
+            "The earliest surviving evidence of organised representative football comes from the Leeward Islands Football Association, established in 1949. Montserrat participated in its regional tournament in 1950, decades before entering CONCACAF competition."
+          ],
+          "images": [
+            "../assets/montserrat/source/HX-5FgVXMAA5aYx.jpg"
+          ]
+        },
+        {
+          "heading": "The first documented league season",
+          "date": "1974",
+          "paragraphs": [
+            "Royal Montserrat Police Force FC became champions in the first documented league season. That year Bata Falcons defeated Kinsale FC 2–0 in the Barclays Knockout Trophy final, evidence that both league and cup football were already established."
+          ],
+          "images": [
+            "../assets/montserrat/source/HYH19CyXoAEqZlI.png"
+          ]
+        },
+        {
+          "heading": "Bata Falcons and Ideal Boys",
+          "date": "1975",
+          "paragraphs": [
+            "Bata Falcons won the 1975 league. Ideal Boys SC was founded in Brades on 15 January that year and later became Ideal Printers SC. Community, workplace, school and religious clubs formed the backbone of island football."
+          ],
+          "images": [
+            "../assets/montserrat/source/HYH2REnXsAAVam1.png"
+          ]
+        },
+        {
+          "heading": "The modern MFA",
+          "date": "1991–1996",
+          "paragraphs": [
+            "The next two decades are poorly documented. Montserrat first entered Caribbean Cup qualification in 1991. The modern MFA was established in 1994, gained CONCACAF affiliation and joined FIFA in 1996."
+          ],
+          "images": [
+            "../assets/montserrat/source/HYH3QuiWMAAxRCM.png"
+          ]
+        },
+        {
+          "heading": "Police champions and the Tremors",
+          "date": "1995/96",
+          "paragraphs": [
+            "Royal Montserrat Police Force won the 1995/96 championship. The following Carib Football League featured five teams, including Ideal Boys, Adventist Trendsetters and Montserrat Volcano Observatory Tremors—founded by the Observatory's scientists."
+          ],
+          "images": [
+            "../assets/montserrat/source/HYH3cttWcAAdVXR.png"
+          ]
+        },
+        {
+          "heading": "Volcanic crisis stops the league",
+          "date": "1996–1999",
+          "paragraphs": [
+            "The volcano that inspired the Tremors' name brought organised football to a standstill. The 1996/97 championship was abandoned, and no league championship was held in 1998 or 1999."
+          ],
+          "images": [
+            "../assets/montserrat/source/HYH4KrWWQAA1q3K.jpg"
+          ]
+        },
+        {
+          "heading": "Football rebuilds in the north",
+          "date": "2000–2002/03",
+          "paragraphs": [
+            "With Plymouth abandoned and much of the population overseas, football rebuilt in northern Montserrat. The championship returned in 2000, with Royal Montserrat Police Force winning three consecutive recorded editions through 2002/03."
+          ],
+          "images": [
+            "../assets/montserrat/source/HYH4oJLWsAAhHe4.png"
+          ]
+        },
+        {
+          "heading": "Blake's Estate",
+          "date": "2002",
+          "paragraphs": [
+            "FIFA's Goal Programme helped finance a new football complex at Blake's Estate, inaugurated in April 2002. It gave Montserrat a permanent football headquarters and an international ground outside the volcanic exclusion zone."
+          ],
+          "images": [
+            "../assets/montserrat/source/HYH4sOSWgAA8JxO.png"
+          ]
+        },
+        {
+          "heading": "Ideal end Police dominance",
+          "date": "2004",
+          "paragraphs": [
+            "Ideal won the 2004 championship and became Montserrat's first representative in the Caribbean Club Championship. Jamaica's Harbour View eliminated them 30–1 on aggregate."
+          ],
+          "images": [
+            "../assets/montserrat/source/HYH5F6sXAAAxtL7.png"
+          ]
+        },
+        {
+          "heading": "Another long hiatus",
+          "date": "2005–2015",
+          "paragraphs": [
+            "No championship is recorded between 2005 and 2015. Meanwhile, the overseas Montserratian community, particularly in England, became increasingly important to the national team's survival."
+          ],
+          "images": [
+            "../assets/montserrat/source/HYH5crJWYAAfHGE.png"
+          ]
+        },
+        {
+          "heading": "The 2016 revival",
+          "date": "2016",
+          "paragraphs": [
+            "The championship returned in 2016 with Royal Montserrat Police Force as champions. Police then became only the second Montserratian club to enter international club competition."
+          ],
+          "images": [
+            "../assets/montserrat/source/HYH6mQHXQAAcIhE.jpg"
+          ]
+        },
+        {
+          "heading": "Caribbean Club Championship",
+          "date": "2017",
+          "paragraphs": [
+            "Police faced Cibao, Don Bosco and Grenades. They lost all three matches, conceding 37 goals without scoring. Cibao eventually won the tournament."
+          ],
+          "images": [
+            "../assets/montserrat/source/HYH62_iWUAA73eX.png"
+          ]
+        },
+        {
+          "heading": "The proposed 2018 championship",
+          "date": "2018–2020",
+          "paragraphs": [
+            "An ambitious 11-team championship was envisaged in 2018, featuring village, school, institutional and commercial clubs, but the competition never materialised. Salem FC reportedly disappeared in 2020 after nearly six decades."
+          ],
+          "images": [
+            "../assets/montserrat/source/HYH7YLCWAAAh94_.jpg"
+          ]
+        },
+        {
+          "heading": "Normalisation committee",
+          "date": "January 2026",
+          "paragraphs": [
+            "FIFA appointed a normalisation committee to address institutional paralysis within the MFA. Restoring effective administration, updating statutes and organising elections became the immediate priorities."
+          ],
+          "images": [
+            "../assets/montserrat/source/HYH8lN6XkAAO872.jpg"
+          ]
+        },
+        {
+          "heading": "The rebuilding challenge",
+          "date": "2026",
+          "paragraphs": [
+            "The MFA is working toward expanding domestic competition and restoring regular international home fixtures. Youth development and community tournaments continue, but rebuilding a sustainable senior championship remains one of Montserrat's greatest football challenges."
+          ],
+          "images": [
+            "../assets/montserrat/source/HYH8vV7WEAEPNta.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "major-competitions",
+      "number": "4",
+      "title": "Major competitions",
+      "subtitle": "A senior league currently without an active edition",
+      "cards": [
+        {
+          "title": "Montserrat Championship",
+          "meta": "Only documented senior league level",
+          "text": "The championship has been extremely irregular since 2004, and no completed national championship is documented since 2020. The source states that no active senior football competition currently exists.",
+          "images": [
+            "../assets/montserrat/source/HYH9_QoW8AASKMJ.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "main-clubs",
+      "number": "5",
+      "title": "Main clubs",
+      "subtitle": "The surviving record is dominated by the Police",
+      "cards": [
+        {
+          "title": "Royal Montserrat Police Force FC",
+          "meta": "Most successful identifiable club in the surviving records",
+          "text": "Royal Montserrat Police Force FC have five titles between 1995/96 and 2016 in Montserrat's surviving championship record. Their institutional backing helped the club survive repeated interruptions to the domestic game.",
+          "images": [
+            "../assets/montserrat/source/HYH_OFUWoAAgs83.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "national-team",
+      "number": "6",
+      "title": "National team",
+      "subtitle": "From Caribbean minnows to a diaspora-powered competitive side",
+      "entries": [
+        {
+          "heading": "Modern international debut",
+          "date": "1991",
+          "paragraphs": [
+            "Although Montserrat fielded representative teams as early as 1950, their modern international history began in the 1991 Caribbean Cup qualifiers. They lost 3–0 to Saint Lucia on 10 May before drawing Anguilla 1–1."
+          ],
+          "images": [
+            "../assets/montserrat/source/HYIAIocXcAAadlX.png"
+          ]
+        },
+        {
+          "heading": "Heavy early defeats",
+          "date": "1992–1994",
+          "paragraphs": [
+            "The next campaigns exposed Montserrat's limitations. In 1992 they lost 5–0 to Antigua & Barbuda and 10–0 to Saint Kitts & Nevis. The 1994 campaign brought defeats of 8–0 and 9–1 against the same opponents."
+          ],
+          "images": [
+            "../assets/montserrat/source/HYIAUP1XEAAuBRd.png"
+          ]
+        },
+        {
+          "heading": "First modern qualifying-round victory",
+          "date": "1995",
+          "paragraphs": [
+            "Montserrat beat Anguilla 3–2 at Plymouth's Sturge Park and won the return 1–0. Morris, Wade, Edwards and Webb supplied the goals."
+          ],
+          "images": [
+            "../assets/montserrat/source/HYIAl2dXYAAclFo.png"
+          ]
+        },
+        {
+          "heading": "The volcanic crisis arrives",
+          "date": "1995",
+          "paragraphs": [
+            "Saint Vincent and the Grenadines then demolished Montserrat 20–0 on aggregate. Within months the Soufrière Hills volcano began erupting, threatening the island's fledgling international programme."
+          ],
+          "images": [
+            "../assets/montserrat/source/HYIAvBcWcAAVOd6.png"
+          ]
+        },
+        {
+          "heading": "FIFA membership but no France 98 campaign",
+          "date": "1996–1999",
+          "paragraphs": [
+            "Despite joining FIFA in 1996, Montserrat did not enter the France 1998 qualifiers. They returned to Caribbean Cup competition in 1999 but lost both legs to the British Virgin Islands, 6–1 on aggregate."
+          ],
+          "images": [
+            "../assets/montserrat/source/HYIA5_pWMAAdkfK.jpg"
+          ]
+        },
+        {
+          "heading": "First World Cup qualifying campaign",
+          "date": "2000",
+          "paragraphs": [
+            "Montserrat made their FIFA World Cup qualifying debut against the Dominican Republic, losing 3–0 and 3–1. Dyer scored Montserrat's first World Cup qualifying goal."
+          ],
+          "images": [
+            "../assets/montserrat/source/HYIBROiXsAEzQN2.jpg"
+          ]
+        },
+        {
+          "heading": "Bottom of the rankings",
+          "date": "2001",
+          "paragraphs": [
+            "Defeats to Saint Martin and Anguilla in the 2001 Caribbean Cup left Montserrat at the bottom of FIFA's rankings and unexpectedly set the stage for one of international football's strangest fixtures."
+          ],
+          "images": [
+            "../assets/montserrat/source/HYIBgwpXkAEIjYc.png"
+          ]
+        },
+        {
+          "heading": "The Other Final",
+          "date": "30 June 2002",
+          "paragraphs": [
+            "On the day Brazil and Germany contested the World Cup final, the world's two lowest-ranked teams met in Thimphu. Bhutan beat Montserrat 4–0 before a large crowd in the match immortalised by the documentary The Other Final."
+          ],
+          "images": [
+            "../assets/montserrat/source/HYIBq4-WEAA4KZ5.png"
+          ]
+        },
+        {
+          "heading": "Bermuda's 20–0 aggregate",
+          "date": "2004",
+          "paragraphs": [
+            "The Germany 2006 qualifiers brought Montserrat's heaviest international defeat. Bermuda won 13–0 before visiting Blake's Estate and winning 7–0."
+          ],
+          "images": [
+            "../assets/montserrat/source/HYICPFuWYAAf7k2.png"
+          ]
+        },
+        {
+          "heading": "A 5–4 near miss",
+          "date": "2004",
+          "paragraphs": [
+            "Later that year Montserrat came agonisingly close to a rare victory. Despite goals from Tesfaye Bramble, Fox, Mendes and Vladimir Farrell, they lost an extraordinary Caribbean Cup qualifier 5–4 to Antigua & Barbuda."
+          ],
+          "images": [
+            "../assets/montserrat/source/HYICe4RXYAAXySA.jpg"
+          ]
+        },
+        {
+          "heading": "Sporadic appearances",
+          "date": "2008–2010",
+          "paragraphs": [
+            "Montserrat lost 7–1 to Suriname in the 2010 World Cup qualifiers and returned to Caribbean Cup action in October 2010, losing three matches without scoring."
+          ],
+          "images": [
+            "../assets/montserrat/source/HYIC-UwWIAAQBUU.jpg"
+          ]
+        },
+        {
+          "heading": "An unbeaten home group",
+          "date": "2014",
+          "paragraphs": [
+            "Montserrat hosted a Caribbean Cup preliminary group at Blake's Estate, beat the US Virgin Islands 1–0 and drew Bonaire 0–0. They remained unbeaten but missed progression on goal difference."
+          ],
+          "images": [
+            "../assets/montserrat/source/HYIY9aFXwAAWzyL.jpg"
+          ]
+        },
+        {
+          "heading": "Improvement against Curaçao",
+          "date": "2015",
+          "paragraphs": [
+            "The Russia 2018 campaign demonstrated further progress. Montserrat lost 2–1 away to Curaçao before drawing 2–2 at Blake's Estate, exiting only 4–3 on aggregate."
+          ],
+          "images": [
+            "../assets/montserrat/source/HYIZHkcW0AE8pYB.png"
+          ]
+        },
+        {
+          "heading": "The diaspora becomes decisive",
+          "paragraphs": [
+            "The national team increasingly resembled a selection of English professional and semi-professional footballers of Montserratian descent. The diaspora created by the volcanic crisis became the Emerald Boys' greatest footballing resource."
+          ],
+          "images": [
+            "../assets/montserrat/source/HYIZQJTW0AABItQ.jpg"
+          ]
+        },
+        {
+          "heading": "Nations League breakthrough",
+          "date": "2018",
+          "paragraphs": [
+            "Under former Scotland international Willie Donachie, Montserrat narrowly lost 2–1 to El Salvador before beating Belize 1–0 and Aruba 2–0 in the inaugural Nations League qualifiers."
+          ],
+          "images": [
+            "../assets/montserrat/source/HYIZmBcXkAAx2uM.png"
+          ]
+        },
+        {
+          "heading": "Three wins but no Gold Cup",
+          "date": "2019",
+          "paragraphs": [
+            "A 2–1 victory over the Cayman Islands took Montserrat to nine points from four matches. They were the only team with three victories to miss the 2019 Gold Cup, falling short on goal difference."
+          ],
+          "images": [
+            "../assets/montserrat/source/HYIZxkxW4AE0_nm.jpg"
+          ]
+        },
+        {
+          "heading": "League B begins",
+          "date": "2019/20",
+          "paragraphs": [
+            "The qualifying campaign still earned Montserrat a place in Nations League B. They opened with a 2–1 victory over Dominican Republic and a 1–1 draw with Saint Lucia."
+          ],
+          "images": [
+            "../assets/montserrat/source/HYIaODBWsAE2Xse.jpg"
+          ]
+        },
+        {
+          "heading": "Second place and Gold Cup preliminaries",
+          "date": "2019/20",
+          "paragraphs": [
+            "Despite losing twice to El Salvador, Montserrat drew away to Dominican Republic and beat Saint Lucia 1–0. They finished second with eight points, retained League B status and earned a place in the 2021 Gold Cup preliminaries."
+          ],
+          "images": [
+            "../assets/montserrat/source/HYIaZzsXcAA0SN6.png"
+          ]
+        },
+        {
+          "heading": "Qatar 2022 qualifying begins unbeaten",
+          "date": "2021",
+          "paragraphs": [
+            "Montserrat drew 2–2 with Antigua & Barbuda and held eventual group winners El Salvador 1–1. For the first time, they looked capable of surviving a World Cup qualifying group."
+          ],
+          "images": [
+            "../assets/montserrat/source/HYIawhdWsAAthhw.jpg"
+          ]
+        },
+        {
+          "heading": "First World Cup qualifying victory",
+          "date": "2 June 2021",
+          "paragraphs": [
+            "Montserrat defeated the US Virgin Islands 4–0 for their first World Cup qualifying win, then beat Grenada 2–1 six days later. They completed the campaign unbeaten with eight points from four matches."
+          ],
+          "images": [
+            "../assets/montserrat/source/HYIa8iZXAAA0UOw.png"
+          ]
+        },
+        {
+          "heading": "Gold Cup preliminary",
+          "date": "2021",
+          "paragraphs": [
+            "Only the group winner advanced and El Salvador finished two points clear. Montserrat then lost 6–1 to Trinidad & Tobago in the 2021 Gold Cup preliminaries."
+          ],
+          "images": [
+            "../assets/montserrat/source/HYIbGDHWoAAc-0i.jpg"
+          ]
+        },
+        {
+          "heading": "A difficult 2022/23 Nations League",
+          "date": "2022/23",
+          "paragraphs": [
+            "Narrow defeats to Guyana and Haiti were followed by a 3–2 victory over Bermuda. The return against Bermuda was cancelled and awarded to their opponents; Montserrat ultimately finished bottom despite drawing the final match."
+          ],
+          "images": [
+            "../assets/montserrat/source/HYIbaklWgAA0VjQ.png"
+          ]
+        },
+        {
+          "heading": "League B survival",
+          "date": "November 2023",
+          "paragraphs": [
+            "Montserrat recovered spectacularly at Blake's Estate, beating Dominican Republic 2–1 and Barbados 4–2. They finished third with nine points and secured another season in League B."
+          ],
+          "images": [
+            "../assets/montserrat/source/HYIbw1SX0AAPmpw.jpg"
+          ]
+        },
+        {
+          "heading": "Relegated to League C",
+          "date": "2024/25",
+          "paragraphs": [
+            "Montserrat won only once, 1–0 against Bonaire, and lost the other five fixtures against El Salvador, Saint Vincent and Bonaire. After three campaigns at League B level, they were relegated."
+          ],
+          "images": [
+            "../assets/montserrat/source/HYIcDi3WsAA_Hzl.jpg"
+          ]
+        },
+        {
+          "heading": "2026 World Cup qualifying",
+          "date": "2024–2025",
+          "paragraphs": [
+            "Montserrat lost 4–1 to Nicaragua and 3–1 to Panama, then returned a year later to beat Belize 1–0 before losing 3–0 to Guyana. They finished fourth with three points."
+          ],
+          "images": [
+            "../assets/montserrat/source/HYIcc9oWwAAqBHH.png"
+          ]
+        },
+        {
+          "heading": "Gabriel Calderón Pellegrino",
+          "date": "July 2026",
+          "paragraphs": [
+            "The MFA appointed Gabriel Calderón Pellegrino as head coach and technical consultant. The immediate priority was to restore League B status and revive hopes of reaching a first Gold Cup."
+          ],
+          "images": [
+            "../assets/montserrat/source/HYIcvrmW8AENGv9.png"
+          ]
+        },
+        {
+          "heading": "A perfect start in Providenciales",
+          "date": "2026/27",
+          "paragraphs": [
+            "Ashley Boatswain scored twice in a 2–0 win over Turks & Caicos before Lyle Taylor and Brandon Barzey supplied the goals in a 3–0 victory over the British Virgin Islands."
+          ],
+          "images": [
+            "../assets/montserrat/source/HYIc-O9W0AEvTIK.png"
+          ]
+        },
+        {
+          "heading": "Perfect League C campaign",
+          "date": "October 2026",
+          "paragraphs": [
+            "Montserrat repeated their victories, beating the British Virgin Islands 2–0 and Turks & Caicos 4–1. They completed the group with four wins, 11 goals scored and only one conceded, immediately securing promotion back to League B."
+          ],
+          "images": [
+            "../assets/montserrat/source/HYIdINIXsAEvTkY.jpg"
+          ]
+        },
+        {
+          "heading": "Gold Cup play-in",
+          "date": "November 2026",
+          "paragraphs": [
+            "The perfect campaign earned a Gold Cup qualifying play-in against Nicaragua. Montserrat led in Santiago but lost 2–1, then fell 2–0 in Managua. Nicaragua advanced 4–1 on aggregate."
+          ],
+          "images": [
+            "../assets/montserrat/source/HYIdWykWQAApU-Y.png"
+          ]
+        },
+        {
+          "heading": "League C championship ahead",
+          "date": "March 2027",
+          "paragraphs": [
+            "Montserrat will contest the League C championship against Aruba in the semi-finals. The source places the Emerald Boys 175th in FIFA's rankings—a remarkable recovery from their days at the very bottom."
+          ],
+          "images": [
+            "../assets/montserrat/source/HYIdgs3W4AAGO2F.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "historical-lineup",
+      "number": "7",
+      "title": "Historical line-up",
+      "subtitle": "A 4-3-3 built around the diaspora generation",
+      "intro": "The supplied XI is largely composed of the diaspora generation that transformed the Emerald Boys from one of world football's weakest sides into a competitive Caribbean team.",
+      "lineup": {
+        "formation": "4-3-3",
+        "image": "../assets/montserrat/source/HYRonQ0W4AETuiN.jpg",
+        "players": [
+          {
+            "position": "GK",
+            "name": "Corrin Brooks-Meade",
+            "years": "2015–2024",
+            "description": "Montserrat's most experienced international goalkeeper, with 23 appearances across the period that saw the Emerald Boys emerge from decades of footballing isolation.",
+            "image": "../assets/montserrat/source/HYRo3duWkAAJI_H.jpg"
+          },
+          {
+            "position": "RB",
+            "name": "Dean Mason",
+            "years": "2012–2024",
+            "description": "Versatile defender and former national appearance record holder.",
+            "image": "../assets/montserrat/source/HYRpXMrWsAA06AY.jpg"
+          },
+          {
+            "position": "CB",
+            "name": "Nathan Pond",
+            "years": "2019–2023",
+            "description": "Experienced leader who played in seven divisions of English football with Fleetwood Town.",
+            "image": "../assets/montserrat/source/HYRpXocX0AADOSW.jpg"
+          },
+          {
+            "position": "CB",
+            "name": "Donervon Daniels",
+            "years": "2022–",
+            "description": "West Bromwich Albion academy graduate and long-time English Football League captain.",
+            "image": "../assets/montserrat/source/HYRqALJW0AAAqyc.jpg"
+          },
+          {
+            "position": "LB",
+            "name": "Craig Braham-Barrett",
+            "years": "2018–2024",
+            "description": "A defensive mainstay during the historic Nations League and 2022 World Cup qualifying campaigns.",
+            "image": "../assets/montserrat/source/HYRqAbBXsAAQsq-.jpg"
+          },
+          {
+            "position": "AM",
+            "name": "Ruel Fox",
+            "years": "2004",
+            "description": "Premier League star who later played for and managed Montserrat.",
+            "image": "../assets/montserrat/source/HYRq1sQW8AE7b1A.jpg"
+          },
+          {
+            "position": "DM",
+            "name": "Brandon Comley",
+            "years": "2018–",
+            "description": "The defensive balance behind Montserrat's revival.",
+            "image": "../assets/montserrat/source/HYRq17UXYAA1ImV.jpg"
+          },
+          {
+            "position": "CM",
+            "name": "Alex Dyer",
+            "years": "2011–",
+            "description": "Record appearance holder and a technical reference across several generations.",
+            "image": "../assets/montserrat/source/HYRq2NRXYAAefe1.jpg"
+          },
+          {
+            "position": "RW",
+            "name": "Brandon Barzey",
+            "years": "2022–",
+            "description": "Direct and increasingly prolific.",
+            "image": "../assets/montserrat/source/HYRraHdWsAAIgQP.jpg"
+          },
+          {
+            "position": "CF",
+            "name": "Lyle Taylor",
+            "years": "2015–",
+            "description": "Record goalscorer and the island's greatest modern football star.",
+            "image": "../assets/montserrat/source/HYRraeWXMAE-eNw.jpg"
+          },
+          {
+            "position": "LW",
+            "name": "Bradley Woods-Garness",
+            "years": "2012–2024",
+            "description": "A key figure in Montserrat's emergence from the international football wilderness.",
+            "image": "../assets/montserrat/source/HYRraybXYAAzg4J.jpg"
+          }
+        ]
+      },
+      "closing": "James Comley, Vladimir Farrell, Jay'lee Hodgson, Ellis Remy, Tesfaye Bramble, Spencer Weir-Daley, Adrian Clifton, Joey Taylor, Jernade Meade, Jeriel Dorsett and emerging Ashley Boatswain are among the omissions."
+    },
+    {
+      "id": "records",
+      "number": "8",
+      "title": "Records",
+      "subtitle": "Team, individual and competitive landmarks",
+      "recordGroups": [
+        {
+          "title": "Team records",
+          "items": [
+            "Earliest recorded match: Antigua 2–0 Montserrat, 1 February 1950.",
+            "Modern debut: Saint Lucia 3–0 Montserrat, 10 May 1991.",
+            "Biggest victory: British Virgin Islands 0–7 Montserrat, 9 September 2012.",
+            "Heaviest defeat: Bermuda 13–0 Montserrat, 29 February 2004."
+          ]
+        },
+        {
+          "title": "Individual records",
+          "items": [
+            "Most caps: Alex Dyer, 42.",
+            "Most goals: Lyle Taylor, 17.",
+            "First World Cup qualifying scorer: Dyer, 19 March 2000.",
+            "First World Cup qualifying victory: 4–0 v US Virgin Islands, 2 June 2021."
+          ]
+        },
+        {
+          "title": "Competitive records",
+          "items": [
+            "Best FIFA ranking: 165th, August 2014.",
+            "Current FIFA ranking in the source: 175th.",
+            "Best World Cup qualifying campaign: unbeaten first round, 2022 cycle.",
+            "Best Gold Cup: Preliminary Round, 2021.",
+            "Best Nations League: 2nd in League B group, 2019/20."
+          ]
+        }
+      ],
+      "images": [
+        "../assets/montserrat/source/HYRsDrzXQAAHjWF.jpg",
+        "../assets/montserrat/source/HYRsRxoWoAAzDuu.jpg",
+        "../assets/montserrat/source/HYRsdqiW8AA62RD.jpg"
+      ]
+    },
+    {
+      "id": "notable-stadiums",
+      "number": "9",
+      "title": "Notable stadiums",
+      "subtitle": "Blake's Estate, buried Plymouth, Salem and a seaside mini-pitch",
+      "cards": [
+        {
+          "title": "Blake's Estate Stadium",
+          "meta": "Near Lookout · opened 2 April 2002 · ~1,000",
+          "text": "Built with FIFA funding and Montserrat's national football ground. Its capacity is extraordinary in local context: the venue could hold close to a quarter of the island's resident population.",
+          "images": [
+            "../assets/montserrat/source/HYR4BboXYAAo0Yw.jpg",
+            "../assets/montserrat/source/HYR4BubX0AAxnlo.jpg"
+          ]
+        },
+        {
+          "title": "Sturge Park",
+          "meta": "Plymouth · historic ground",
+          "text": "Better known for cricket, Sturge Park hosted the national football team's 1995 Caribbean Cup qualifiers, including the 3–2 win over Anguilla. It now lies inside the volcanic exclusion zone.",
+          "images": [
+            "../assets/montserrat/source/HYR4kDVWoAEizJZ.jpg",
+            "../assets/montserrat/source/HYR4kX2WIAEJ4ga.jpg"
+          ]
+        },
+        {
+          "title": "Salem Park",
+          "meta": "Salem",
+          "text": "Salem Park served as a domestic football venue during the volcanic crisis, including a four-team tournament in September 1996. With Plymouth increasingly inaccessible, such grounds became essential to keeping sport alive.",
+          "images": [
+            "../assets/montserrat/source/HYR6OEyWIAAAO2_.jpg",
+            "../assets/montserrat/source/HYR6OWTXIAArt7O.jpg"
+          ]
+        },
+        {
+          "title": "Lookout Community Mini Football Field",
+          "meta": "Lookout · Marguerita Bay",
+          "text": "Financed by FIFA as part of Montserrat's post-eruption recovery, this exposed seaside hilltop pitch overlooks Marguerita Bay, with Antigua visible across the sea.",
+          "images": [
+            "../assets/montserrat/source/HYR7RgFWAAA0fGZ.jpg",
+            "../assets/montserrat/source/HYR7R9hW4AAzbde.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "road-2030",
+      "number": "10",
+      "title": "2030 FIFA World Cup road",
+      "subtitle": "Eligible",
+      "entries": [
+        {
+          "heading": "Montserrat remain eligible",
+          "paragraphs": [
+            "Montserrat is eligible for the 2030 FIFA World Cup and will enter the CONCACAF qualifying process."
+          ],
+          "images": []
+        }
+      ]
+    }
+  ]
+}
