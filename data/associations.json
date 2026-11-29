@@ -1164,7 +1164,9 @@
           "flag": "🇲🇸",
           "confederation": "concacaf",
           "status": "active",
-          "logo": ""
+          "logo": "./assets/logos/concacaf/021.png",
+          "page": "./associations/montserrat.html",
+          "note": "Eligible for qualification to the 2030 FIFA World Cup."
         },
         {
           "name": "Nicaragua",
