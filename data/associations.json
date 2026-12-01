@@ -102,7 +102,9 @@
           "flag": "🇬🇺",
           "confederation": "afc",
           "status": "active",
-          "logo": ""
+          "logo": "./assets/logos/afc/022.png",
+          "page": "./associations/guam.html",
+          "note": "In contention for qualification to the 2030 FIFA World Cup."
         },
         {
           "name": "Hong Kong, China",
