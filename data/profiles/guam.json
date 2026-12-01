@@ -1,0 +1,1031 @@
+{
+  "meta": {
+    "title": "Guam · The 211 Files",
+    "description": "Guam in The 211 Files: country, football origins, competitions, clubs, national-team history, historical XI, records, stadiums and the road to 2030.",
+    "source": {
+      "label": "Supplied Guam thread export",
+      "file": "Guam.docx",
+      "imageCount": 108
+    },
+    "sourceNote": "The supplied DOCX contains the complete thread and 108 direct X-media images. All source files retain their original X-media filenames and extensions."
+  },
+  "hero": {
+    "series": "THE 211 FILES",
+    "fileNumber": "#022",
+    "country": "Guam",
+    "flag": "🇬🇺",
+    "association": "Guam Football Association (GFA)",
+    "founded": "1975",
+    "fifa": "1996",
+    "confederation": "AFC · EAFF",
+    "status": "In contention",
+    "statusClass": "active",
+    "worldCupAppearances": "0",
+    "bestRecords": [
+      "AFC Challenge Cup: Group stage, 2006",
+      "FIFA World Cup qualifying: Round 2, 2018 & 2022"
+    ],
+    "hashtag": "#From211to1",
+    "logo": "../assets/logos/afc/022.png",
+    "fallbackLogo": "../assets/guam/source/HYXXnXpXEAAwwmD.png"
+  },
+  "sections": [
+    {
+      "id": "country",
+      "number": "1",
+      "title": "Country",
+      "subtitle": "Guåhan, the largest and southernmost Mariana Island",
+      "entries": [
+        {
+          "paragraphs": [
+            "Guam (Guåhan) is the largest and southernmost of the Mariana Islands. Covering 549 km² in the western Pacific and home to 153,836 people at the 2020 census, it combines Indigenous CHamoru traditions with Spanish, American, Filipino and wider Micronesian influences."
+          ],
+          "images": [
+            "../assets/guam/source/HYXYgbGXYAAiVBX.jpg",
+            "../assets/guam/source/HYXYlLBXgAIBLnK.jpg",
+            "../assets/guam/source/HYXYrnbWAAA2O4l.jpg",
+            "../assets/guam/source/HYXa_p-W4AAFTJ7.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "recent-history",
+      "number": "2",
+      "title": "Recent history",
+      "subtitle": "Spanish colonisation, war, US rule and unresolved political status",
+      "entries": [
+        {
+          "heading": "Austronesian settlement and Spanish colonisation",
+          "date": "Prehistory–1668",
+          "paragraphs": [
+            "The Marianas were settled by Austronesian navigators thousands of years before Ferdinand Magellan reached Guam in 1521. Spain claimed the islands in 1565, but permanent colonisation began with Diego Luis de San Vitores' Jesuit mission in 1668."
+          ],
+          "images": [
+            "../assets/guam/source/HYXbgEoXEAA62hQ.png"
+          ]
+        },
+        {
+          "heading": "Guam is separated from the Northern Marianas",
+          "date": "1898–1899",
+          "paragraphs": [
+            "During the Spanish-American War, the United States captured Guam in 1898. Spain sold the remaining Mariana Islands to Germany the following year, creating the political separation between Guam and the Northern Marianas that continues today."
+          ],
+          "images": [
+            "../assets/guam/source/HYXb06hXsAAYwGT.png"
+          ]
+        },
+        {
+          "heading": "Japanese occupation and Liberation Day",
+          "date": "1941–1944",
+          "paragraphs": [
+            "Japan occupied Guam in December 1941. The island endured more than two years of occupation before American forces retook it in 1944. The July 1944 landings are commemorated annually as Liberation Day."
+          ],
+          "images": [
+            "../assets/guam/source/HYXcHBdWcAAcQWd.png"
+          ]
+        },
+        {
+          "heading": "Civil government and US citizenship",
+          "date": "1950–1972",
+          "paragraphs": [
+            "The Organic Act of 1950 established civilian government and granted US citizenship to Guam's inhabitants. The island elected its first governor in 1970 and gained a non-voting representative in the US House of Representatives in 1972."
+          ],
+          "images": [
+            "../assets/guam/source/HYXcSN6WMAAIvz_.png"
+          ]
+        },
+        {
+          "heading": "An unincorporated US territory",
+          "paragraphs": [
+            "Guam remains an unincorporated US territory and a strategically important military outpost. Its unresolved political status, military expansion and preservation of CHamoru identity remain central issues in island life."
+          ],
+          "images": [
+            "../assets/guam/source/HYXcgRiXQAAeF2Z.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "football-origins",
+      "number": "3",
+      "title": "Football origins",
+      "subtitle": "Whang, Gillespie, military communities and the long rise of the G-League",
+      "entries": [
+        {
+          "heading": "Two unlikely pioneers",
+          "date": "Late 1960s",
+          "paragraphs": [
+            "Organised football in Guam began to take shape through Irish priest Father Tony Gillespie and Charles 'Charlie' Whang, a businessman who had grown up playing football in the Philippines."
+          ],
+          "images": [
+            "../assets/guam/source/HYXfxzBWgAAO_WB.png"
+          ]
+        },
+        {
+          "heading": "The first Guam Soccer Cup",
+          "date": "1973",
+          "paragraphs": [
+            "Whang settled in Guam in 1967 and promoted recreational football with Gillespie. In 1973 he reportedly organised the first Guam Soccer Cup, won by his own SPI team."
+          ],
+          "images": [
+            "../assets/guam/source/HYXgI6WW4AACs08.png"
+          ]
+        },
+        {
+          "heading": "The GFA is incorporated",
+          "date": "May 1975",
+          "paragraphs": [
+            "The Guam Football (Soccer) Association was incorporated as a non-profit organisation. Whang became its first president, with Gillespie and Don Pedro among the founding figures."
+          ],
+          "images": [
+            "../assets/guam/source/HYXgU9DXoAA_Dqa.png"
+          ]
+        },
+        {
+          "heading": "A national team appears",
+          "date": "August 1975",
+          "paragraphs": [
+            "Guam hosted the South Pacific Games and fielded its first international football team. The island now had both an organised football administration and a representative side."
+          ],
+          "images": [
+            "../assets/guam/source/HYXgf7wXAAA7-pu.png"
+          ]
+        },
+        {
+          "heading": "Grassroots through military communities",
+          "paragraphs": [
+            "Military communities helped develop youth football during the association's early years. The sport gradually spread beyond expatriate and military circles on an island more traditionally associated with baseball and basketball."
+          ],
+          "images": [
+            "../assets/guam/source/HYXguc8XEAASODF.png"
+          ]
+        },
+        {
+          "heading": "University of Guam dominance",
+          "date": "1990–1993",
+          "paragraphs": [
+            "The surviving domestic championship record begins in 1990. The University of Guam dominated those early documented seasons, winning four consecutive championships."
+          ],
+          "images": [
+            "../assets/guam/source/HYXhwy5WYAATYol.png"
+          ]
+        },
+        {
+          "heading": "Guam chooses Asia",
+          "date": "1991–1996",
+          "paragraphs": [
+            "Despite Guam's location in Oceania, the GFA pursued Asian affiliation. It became an AFC associate member in 1991 and secured full membership in both FIFA and the AFC in 1996."
+          ],
+          "images": [
+            "../assets/guam/source/HYXh_tuXMAAdNPU.png"
+          ]
+        },
+        {
+          "heading": "New domestic powers",
+          "date": "1994–1997",
+          "paragraphs": [
+            "Tumon Taivon won the 1994 championship, Continental Micronesia G-Force took the next two editions and Tumon Soccer Club reclaimed the title in 1997."
+          ],
+          "images": [
+            "../assets/guam/source/HYXjsHgWMAAVLy9.png"
+          ]
+        },
+        {
+          "heading": "Spring and fall championships",
+          "date": "1998–2000",
+          "paragraphs": [
+            "From 1998 Guam organised separate spring and fall championships, with an overall champion decided between the winners when necessary. Andersen Soccer Club became champion in 1998, followed by Coors Light Silver Bullets in 1999 and 2000."
+          ],
+          "images": [
+            "../assets/guam/source/HYX2h2CXAAETxKg.png"
+          ]
+        },
+        {
+          "heading": "The Shipyard dynasty",
+          "date": "2001–2006",
+          "paragraphs": [
+            "The Silver Bullets became Staywell Zoom in 2001 and Guam Shipyard in 2002. The club dominated the early 2000s, winning both seasonal championships in 2002, 2003, 2005 and 2006."
+          ],
+          "images": [
+            "../assets/guam/source/HYX2u6GWsAAnPbN.png"
+          ]
+        },
+        {
+          "heading": "A permanent football home and the EAFF",
+          "date": "2002",
+          "paragraphs": [
+            "The GFA opened its National Training Center in Harmon, giving football a permanent home. Guam also became one of the founding members of the East Asian Football Federation."
+          ],
+          "images": [
+            "../assets/guam/source/HYX3Ao1WYAAS2Pb.png"
+          ]
+        },
+        {
+          "heading": "The U18 national selection wins domestically",
+          "date": "2004",
+          "paragraphs": [
+            "Guam's U18 national selection interrupted Shipyard's dominance by winning both domestic seasons, illustrating the growing importance of the island's youth development programme."
+          ],
+          "images": [
+            "../assets/guam/source/HYX3P7JWQAAhYgS.png"
+          ]
+        },
+        {
+          "heading": "Quality Distributors emerge",
+          "date": "2007 onward",
+          "paragraphs": [
+            "Quality Distributors, whose football roots within the GFA date to 1986, won the 2007 championship and the first three editions of the reorganised autumn-to-spring league."
+          ],
+          "images": [
+            "../assets/guam/source/HYX3slYWsAEFyYQ.png"
+          ]
+        },
+        {
+          "heading": "GFA Cup and training-centre improvements",
+          "date": "2008–2009",
+          "paragraphs": [
+            "The GFA Cup was established in 2008 as an additional competition across the domestic divisions. Further FIFA-supported improvements to the National Training Center were inaugurated in 2009."
+          ],
+          "images": [
+            "../assets/guam/source/HYX_3OeWwAARYEQ.png"
+          ]
+        },
+        {
+          "heading": "Cars Plus interrupts Quality",
+          "date": "2010/11–2012/13",
+          "paragraphs": [
+            "Cars Plus won in 2010/11, but Quality Distributors answered with back-to-back titles in 2011/12 and 2012/13, completing six overall championships in seven editions."
+          ],
+          "images": [
+            "../assets/guam/source/HYYAIpAWoAAg8yF.png"
+          ]
+        },
+        {
+          "heading": "Rovers begin a six-peat",
+          "date": "2013/14",
+          "paragraphs": [
+            "Rovers FC won their first championship in 2013/14, beginning a run of six consecutive league titles and becoming the principal domestic power of the 2010s."
+          ],
+          "images": [
+            "../assets/guam/source/HYYA2Q5XAAAyrtj.jpg"
+          ]
+        },
+        {
+          "heading": "Guam enters AFC club competition",
+          "date": "19 August 2016",
+          "paragraphs": [
+            "Rovers became the first Guamanian club to contest an official AFC club match, losing 2–0 to Kyrgyzstan's Dordoi in Bishkek during qualifying for the 2017 AFC Cup."
+          ],
+          "images": [
+            "../assets/guam/source/HYYBEReWcAAUH9H.jpg"
+          ]
+        },
+        {
+          "heading": "Richard Lai scandal",
+          "date": "2017",
+          "paragraphs": [
+            "Long-serving GFA president Richard Lai pleaded guilty in the United States to corruption-related charges involving international football officials. FIFA later banned him from football for life."
+          ],
+          "images": [
+            "../assets/guam/source/HYYBXSfWkAAXmIr.jpg"
+          ]
+        },
+        {
+          "heading": "COVID interrupts the league",
+          "date": "2019/20–2021/22",
+          "paragraphs": [
+            "Rovers completed their six-peat in 2018/19, but COVID-19 interrupted domestic football in March 2020. The 2019/20 championship was abandoned and neither of the following two seasons was completed."
+          ],
+          "images": [
+            "../assets/guam/source/HYYBm7nWUAECCdP.png"
+          ]
+        },
+        {
+          "heading": "Wings take over",
+          "date": "2022/23",
+          "paragraphs": [
+            "Wings FC won the returning championship and travelled to Saipan in December 2023 for the inaugural Marianas Club Championship, losing 2–1 to Northern Marianas champions Eleven Tiger."
+          ],
+          "images": [
+            "../assets/guam/source/HYYB5KVXQAAZ7Q-.jpg"
+          ]
+        },
+        {
+          "heading": "The G-League relaunch",
+          "date": "2024",
+          "paragraphs": [
+            "The Budweiser Soccer League was relaunched as the G-League. Wings won all 12 regular-season matches, scored 158 goals and secured the inaugural championship."
+          ],
+          "images": [
+            "../assets/guam/source/HYYCLAJWQAAzcfm.jpg"
+          ]
+        },
+        {
+          "heading": "Rovers reclaim the title",
+          "date": "2025",
+          "paragraphs": [
+            "Rovers topped the regular season with 40 points from 14 matches, beat Strykers 10–1 in the semi-final and edged Wings 5–4 in a spectacular championship final."
+          ],
+          "images": [
+            "../assets/guam/source/HYYCTj5XYAA1eEj.jpg"
+          ]
+        },
+        {
+          "heading": "First Marianas Club Championship victory",
+          "date": "28 February 2026",
+          "paragraphs": [
+            "Rovers gave Guam its first win in the Marianas Club Championship by defeating Northern Marianas champions Kanoa FC 5–0 in Saipan."
+          ],
+          "images": [
+            "../assets/guam/source/HYYCjmeXMAA1GG3.jpg"
+          ]
+        },
+        {
+          "heading": "Wings strike back",
+          "date": "2026",
+          "paragraphs": [
+            "Wings won five of six matches in the shortened championship and drew 6–6 with Rovers. Both finished unbeaten, but Wings' 16 points were enough for a third domestic title in four editions."
+          ],
+          "images": [
+            "../assets/guam/source/HYYCzEkWEAAZYXS.jpg"
+          ]
+        },
+        {
+          "heading": "Rovers v Wings continues",
+          "date": "2026/27",
+          "paragraphs": [
+            "The rivalry resumed in October. After four rounds both had won every match, with Rovers leading on goal difference after scoring 50 goals and conceding only two."
+          ],
+          "images": [
+            "../assets/guam/source/HYYDDJ5XMAAeM78.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "major-competitions",
+      "number": "4",
+      "title": "Major competitions",
+      "subtitle": "Håya, Lagu, the GFA Cup and the Asian pathway",
+      "cards": [
+        {
+          "title": "Budweiser G-League",
+          "meta": "Håya + Lagu · no promotion/relegation",
+          "text": "Guam's senior men's league system has two divisions, Håya and Lagu. The top division has eight teams in 2026/27; the second also accommodates reserve teams. There is no promotion or relegation between them.",
+          "images": [
+            "../assets/guam/source/HYYEMlAXUAIrjDT.jpg"
+          ]
+        },
+        {
+          "title": "Flexible championship formats",
+          "meta": "Playoffs or round robin",
+          "text": "The championship format has varied. In 2025 clubs played a double round robin followed by four-team playoffs; the shortened 2026 edition used a single round robin, while 2026/27 returned to an autumn start.",
+          "images": [
+            "../assets/guam/source/HYYEv6jXEAAY6aU.png"
+          ]
+        },
+        {
+          "title": "Bank of Guam GFA Cup",
+          "meta": "Open knockout",
+          "text": "The GFA Cup has historically operated as an open knockout involving clubs from different divisions. The association also organises Masters football, futsal, beach soccer and extensive age-group competitions.",
+          "images": [
+            "../assets/guam/source/HYYGA4fW0AA4t1f.png"
+          ]
+        },
+        {
+          "title": "AFC Challenge League",
+          "meta": "One preliminary-stage berth in 2026/27",
+          "text": "Guam has been allocated one preliminary-stage berth in the AFC Challenge League for 2026/27, subject to licensing and entry requirements. No Guamanian men's club has played in Asian club competition since 2016.",
+          "images": [
+            "../assets/guam/source/HYYGMjxWUAA6bYz.jpg"
+          ]
+        },
+        {
+          "title": "Challenge League → Champions League Two → Elite",
+          "meta": "Asian club pathway",
+          "text": "In the source's pathway, the AFC Challenge League winner and runner-up qualify for the next AFC Champions League Two, whose winner reaches the following AFC Champions League Elite preliminary stage.",
+          "images": [
+            "../assets/guam/source/HYYHx8xWoAAr59Q.jpg",
+            "../assets/guam/source/HYYHyoiW4AAAuQZ.jpg"
+          ]
+        },
+        {
+          "title": "Marianas Club Championship",
+          "meta": "Guam v Northern Mariana Islands champions",
+          "text": "Established with EAFF support in 2023, the competition offers a more accessible international stage and revives the regional sporting connection between the two Mariana football systems.",
+          "images": [
+            "../assets/guam/source/HYYI9ueWQAAng65.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "main-clubs",
+      "number": "5",
+      "title": "Main clubs",
+      "subtitle": "Shipyard's historical record, Rovers' six-peat and Wings' modern challenge",
+      "cards": [
+        {
+          "title": "Guam Shipyard",
+          "meta": "9 recognised overall championships",
+          "text": "The island's most successful historical club, including titles won under earlier names. Despite that legacy, Shipyard did not feature in the shortened 2026 top-flight season.",
+          "images": [
+            "../assets/guam/source/HYYJWZJXQAAQ8Wj.png"
+          ]
+        },
+        {
+          "title": "NAPA Rovers",
+          "meta": "7 championships",
+          "text": "Rovers won six consecutive titles between 2013 and 2019, pioneered Guam's official AFC club participation and returned to the summit in 2025.",
+          "images": [
+            "../assets/guam/source/HYYJqgWXMAElfRn.png"
+          ]
+        },
+        {
+          "title": "Quality Distributors",
+          "meta": "6 championships · roots in 1986",
+          "text": "One of Guam's longest-established active football organisations, Quality combined a major senior-team dynasty from 2007 to 2013 with extensive grassroots development.",
+          "images": [
+            "../assets/guam/source/HYYJ-6bXQAAYtS0.png"
+          ]
+        },
+        {
+          "title": "Wings FC",
+          "meta": "Champions 2022/23, 2024, 2026",
+          "text": "Wings are the great post-pandemic power. Their rivalry with Rovers has become the central narrative of contemporary Guamanian domestic football.",
+          "images": [
+            "../assets/guam/source/HYYKKR_W0AAuI4X.png"
+          ]
+        },
+        {
+          "title": "Bank of Guam Strykers",
+          "meta": "Men's, women's and youth programmes",
+          "text": "A major contemporary institution. Their women's side broke new ground in 2025 by entering the AFC Women's Champions League preliminaries.",
+          "images": [
+            "../assets/guam/source/HYYKaiMXkAAGDvM.png"
+          ]
+        },
+        {
+          "title": "The wider G-League landscape",
+          "meta": "University of Guam · Tumon · Dededo · Islanders · Sidekick · Southern clubs",
+          "text": "Guam's wider landscape is built around amateur competition, community organisations, schools and local commercial sponsorship, with clubs such as the UOG Cobras, Tumon, Dededo and Islanders alongside other local sides.",
+          "images": [
+            "../assets/guam/source/HYYKqW_WEAACgEC.png",
+            "../assets/guam/source/HYYKwk_XgAAq6vV.png",
+            "../assets/guam/source/HYYK37rWYAA1oL9.png",
+            "../assets/guam/source/HYYLJ_lWsAAZfRc.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "national-team",
+      "number": "6",
+      "title": "National team",
+      "subtitle": "From Pacific beatings to the Matao miracle of 2015",
+      "entries": [
+        {
+          "heading": "International debut",
+          "date": "1975 South Pacific Games",
+          "paragraphs": [
+            "Guam debuted at the South Pacific Games on home soil. They lost 5–1 to the Solomon Islands on 2 August and then 11–0 to Fiji."
+          ],
+          "images": [
+            "../assets/guam/source/HYYL4YXXsAAUh74.png"
+          ]
+        },
+        {
+          "heading": "First recorded victories",
+          "date": "1979",
+          "paragraphs": [
+            "At the Fiji South Pacific Games, Guam again struggled with the established powers but won the consolation tournament matches 4–2 against Western Samoa and 7–2 against Tuvalu."
+          ],
+          "images": [
+            "../assets/guam/source/HYYMHQNXYAAulZW.jpg"
+          ]
+        },
+        {
+          "heading": "A sporadic 1980s",
+          "date": "1981",
+          "paragraphs": [
+            "International activity remained intermittent. Guam hosted West German club TSV Sonthofen and toured the Philippines, winning three of four matches against local amateur opposition."
+          ],
+          "images": [
+            "../assets/guam/source/HYYMl2zXQAAQgl5.png"
+          ]
+        },
+        {
+          "heading": "Pacific tournaments return",
+          "date": "1991–1995",
+          "paragraphs": [
+            "Guam returned to the South Pacific Games in 1991 and 1995 and played the 1993 South Pacific Mini Games. Heavy defeats continued to expose the gulf to Oceania's leading nations."
+          ],
+          "images": [
+            "../assets/guam/source/HYYMxkNWwAAyubo.png"
+          ]
+        },
+        {
+          "heading": "First Asian Cup qualifying campaign",
+          "date": "1996",
+          "paragraphs": [
+            "After full AFC membership, Guam entered Asian Cup qualifying for the first time and lost 9–0 to South Korea, 9–0 to Vietnam and 9–2 to Chinese Taipei."
+          ],
+          "images": [
+            "../assets/guam/source/HYYNBuwXEAAr3bi.png"
+          ]
+        },
+        {
+          "heading": "Micronesian Games silver",
+          "date": "1998",
+          "paragraphs": [
+            "Guam won all five group matches and scored 52 goals at the Micronesian Games in Palau, but lost the final 3–0 to the Northern Mariana Islands. The tournament was played nine-a-side."
+          ],
+          "images": [
+            "../assets/guam/source/HYYNrO7WMAAVV8L.png"
+          ]
+        },
+        {
+          "heading": "The brutal 2000 qualifiers",
+          "date": "2000",
+          "paragraphs": [
+            "Asian Cup qualifying included a 19–0 defeat to China. Later that year Guam entered World Cup qualifying for the first time, losing 19–0 to Iran and 16–0 to Tajikistan in Tabriz."
+          ],
+          "images": [
+            "../assets/guam/source/HYYN6axWQAARcRD.png"
+          ]
+        },
+        {
+          "heading": "EAFF begins",
+          "date": "2003",
+          "paragraphs": [
+            "Guam lost all four matches in the inaugural East Asian Championship qualifiers and then suffered further defeats against Bhutan and Mongolia in Asian Cup qualifying."
+          ],
+          "images": [
+            "../assets/guam/source/HYYdDgMXEAAd_rf.png"
+          ]
+        },
+        {
+          "heading": "The lowest point",
+          "date": "11 March 2005",
+          "paragraphs": [
+            "North Korea defeated Guam 21–0 in Taipei during East Asian Championship qualifying, still the heaviest defeat in Guamanian international football."
+          ],
+          "images": [
+            "../assets/guam/source/HYYdic7WQAAEsVf.jpg"
+          ]
+        },
+        {
+          "heading": "AFC Challenge Cup",
+          "date": "2006",
+          "paragraphs": [
+            "Guam entered the inaugural AFC Challenge Cup in Bangladesh and lost to Palestine 11–0, Bangladesh 3–0 and Cambodia 3–0."
+          ],
+          "images": [
+            "../assets/guam/source/HYYd09nXAAAOP0H.jpg"
+          ]
+        },
+        {
+          "heading": "The Marianas rivalry",
+          "date": "2007",
+          "paragraphs": [
+            "Guam beat the Northern Mariana Islands 3–2 in Saipan and 9–0 at home, Zachary Pangelinan scoring five in the latter. The meetings helped establish the modern Marianas Cup tradition."
+          ],
+          "images": [
+            "../assets/guam/source/HYYeBpOWIAANZ8m.jpg"
+          ]
+        },
+        {
+          "heading": "First win over a FIFA member",
+          "date": "11 March 2009",
+          "paragraphs": [
+            "Christopher Mendiola scored the only goal against Mongolia at LeoPalace Resort during East Asian Championship qualifying: Guam's first recognised senior victory over another FIFA member."
+          ],
+          "images": [
+            "../assets/guam/source/HYYeR8BX0AAD2xq.png"
+          ]
+        },
+        {
+          "heading": "An unbeaten opening round",
+          "date": "2009",
+          "paragraphs": [
+            "Guam then beat the Northern Marianas 2–1 and drew Macau 2–2 to advance unbeaten. Hong Kong, Chinese Taipei and North Korea proved too strong in the next round."
+          ],
+          "images": [
+            "../assets/guam/source/HYYehfVW8AEBW7j.png"
+          ]
+        },
+        {
+          "heading": "Pacific Games improvement",
+          "date": "2011",
+          "paragraphs": [
+            "At the Pacific Games in New Caledonia, Guam beat American Samoa 2–0 and drew Tuvalu 1–1, another step toward competitiveness."
+          ],
+          "images": [
+            "../assets/guam/source/HYYgXnJW8AAfjoz.png"
+          ]
+        },
+        {
+          "heading": "Gary White and the Matao identity",
+          "date": "2012",
+          "paragraphs": [
+            "English coach Gary White transformed Guam's ambitions. The team adopted the name Matao, recalling the ancient CHamoru social elite, and intensified recruitment of eligible overseas footballers."
+          ],
+          "images": [
+            "../assets/guam/source/HYYgmEXXYAA5MEB.png"
+          ]
+        },
+        {
+          "heading": "East Asian progress",
+          "date": "2012–2013",
+          "paragraphs": [
+            "Guam won an East Asian Cup opening round by beating the Northern Marianas 3–1 and Macau 3–0, and also finished third at the 2012 Philippine Peace Cup."
+          ],
+          "images": [
+            "../assets/guam/source/HYYg2NQWQAAyBxH.png"
+          ]
+        },
+        {
+          "heading": "Stronger opposition",
+          "date": "2013",
+          "paragraphs": [
+            "The next East Asian Cup round brought defeats to Hong Kong, North Korea and Australia, but Guam held Chinese Taipei 1–1—a sharp contrast with the humiliations of the previous decade."
+          ],
+          "images": [
+            "../assets/guam/source/HYYhIPGW4AAAu_Q.png"
+          ]
+        },
+        {
+          "heading": "Cambodia beaten in Phnom Penh",
+          "date": "November 2013",
+          "paragraphs": [
+            "Guam defeated Cambodia 2–0 in Phnom Penh. A year later they advanced through the opening East Asian Cup qualifying round unbeaten, keeping clean sheets against Macau, Mongolia and the Northern Marianas."
+          ],
+          "images": [
+            "../assets/guam/source/HYYhcEhXMAAGX0K.png"
+          ]
+        },
+        {
+          "heading": "Chinese Taipei defeated",
+          "date": "November 2014",
+          "paragraphs": [
+            "Guam beat Chinese Taipei 2–1 and held Hong Kong 0–0 in the second qualifying round. Only North Korea defeated a Matao side that was no longer an automatic whipping boy."
+          ],
+          "images": [
+            "../assets/guam/source/HYYhr20WMAESRrm.png"
+          ]
+        },
+        {
+          "heading": "Back in World Cup qualifying",
+          "date": "Russia 2018 cycle",
+          "paragraphs": [
+            "Having skipped the 2006, 2010 and 2014 qualifiers, Guam returned with a FIFA ranking high enough to bypass the preliminary round and enter a group with Iran, Oman, Turkmenistan and India."
+          ],
+          "images": [
+            "../assets/guam/source/HYYh3SlXwAADayC.png"
+          ]
+        },
+        {
+          "heading": "First World Cup qualifying victory",
+          "date": "11 June 2015",
+          "paragraphs": [
+            "A Serdar Annaorazov own goal gave Guam a historic 1–0 home victory over Turkmenistan at the GFA National Training Center. Fifteen years after Tabriz, the Matao had their first WCQ win."
+          ],
+          "images": [
+            "../assets/guam/source/HYYiG6MWgAAQeKz.png"
+          ]
+        },
+        {
+          "heading": "India stunned",
+          "date": "16 June 2015",
+          "paragraphs": [
+            "Brandon McDonald and Travis Nicklaw scored in a 2–1 victory over India. Sunil Chhetri's late goal could not prevent Guam from briefly sitting atop the group."
+          ],
+          "images": [
+            "../assets/guam/source/HYYiS9PW0AAi-1_.png"
+          ]
+        },
+        {
+          "heading": "Seven points in Round Two",
+          "date": "2015–2016",
+          "paragraphs": [
+            "After losing 6–0 in Iran, Guam held Oman 0–0 at home. They lost their final four matches, including three narrow 1–0 away defeats, but finished above India with seven points."
+          ],
+          "images": [
+            "../assets/guam/source/HYYivJUWQAAxp94.png"
+          ]
+        },
+        {
+          "heading": "Momentum fades",
+          "date": "2016 onward",
+          "paragraphs": [
+            "Gary White departed in 2016, Guam lost all three matches in the next East Asian Championship round, and financial constraints forced the GFA to withdraw from the final stage of 2019 Asian Cup qualifying."
+          ],
+          "images": [
+            "../assets/guam/source/HYYi7k8W0AAqAL6.png"
+          ]
+        },
+        {
+          "heading": "Karl Dodd and the 2018 EAFF qualifiers",
+          "paragraphs": [
+            "Australian coach Karl Dodd took charge. Guam beat the Northern Marianas 4–0, lost 2–0 to Macau and drew Mongolia 1–1, failing to progress."
+          ],
+          "images": [
+            "../assets/guam/source/HYYjJF1WUAAfMfu.png"
+          ]
+        },
+        {
+          "heading": "Bhutan overturned",
+          "date": "June 2019",
+          "paragraphs": [
+            "Guam lost 1–0 in Bhutan but responded with a magnificent 5–0 home victory, Jason Cunliffe scoring a hat-trick to send the Matao into Round Two."
+          ],
+          "images": [
+            "../assets/guam/source/HYYjV7MW0AAFE6D.png"
+          ]
+        },
+        {
+          "heading": "A much harder Round Two",
+          "date": "2019",
+          "paragraphs": [
+            "Syria, China, Philippines and Maldives formed the next group. Guam lost all five matches played before the pandemic, scoring only twice."
+          ],
+          "images": [
+            "../assets/guam/source/HYYjgoHWkAAwLfy.jpg"
+          ]
+        },
+        {
+          "heading": "Qualification resumes",
+          "date": "2021",
+          "paragraphs": [
+            "Guam lost the remaining three World Cup qualifiers without scoring and finished bottom with eight defeats and a 2–32 goal difference. Cambodia then eliminated them 3–1 on aggregate in Asian Cup playoffs."
+          ],
+          "images": [
+            "../assets/guam/source/HYYjtL0W4AAq1ty.png"
+          ]
+        },
+        {
+          "heading": "Ross Awa takes charge",
+          "date": "June 2023",
+          "paragraphs": [
+            "Former women's national-team coach Ross Awa became Matao head coach, with Singapore awaiting in the preliminary round of the 2026 World Cup qualifiers."
+          ],
+          "images": [
+            "../assets/guam/source/HYYj5qPW0AAnEi9.jpg"
+          ]
+        },
+        {
+          "heading": "Singapore ends the 2026 campaign",
+          "date": "October 2023",
+          "paragraphs": [
+            "Guam lost 2–1 in Singapore, Jason Cunliffe scoring late, and then 1–0 in Harmon. Their World Cup and Asian Cup qualifying campaigns ended after just two matches."
+          ],
+          "images": [
+            "../assets/guam/source/HYYkEZfXcAE3xau.jpg"
+          ]
+        },
+        {
+          "heading": "Macau beaten, Hong Kong too strong",
+          "date": "December 2024",
+          "paragraphs": [
+            "Guam beat Macau 2–1 in the EAFF preliminary competition before Hong Kong won the decisive playoff 5–0 to claim the final place at the 2025 East Asian Championship."
+          ],
+          "images": [
+            "../assets/guam/source/HYYkbNuWwAARFB6.jpg"
+          ]
+        },
+        {
+          "heading": "FIFA Series",
+          "date": "March 2026",
+          "paragraphs": [
+            "Guam travelled to Puerto Rico for the expanded FIFA Series. After losing 4–0 to the hosts, they met fellow Pacific islanders American Samoa in the third-place match."
+          ],
+          "images": [
+            "../assets/guam/source/HYYktT8XQAA-ob0.jpg"
+          ]
+        },
+        {
+          "heading": "A record win over a FIFA member",
+          "date": "28 March 2026",
+          "paragraphs": [
+            "Guam beat American Samoa 6–0 in Bayamón. Seventeen-year-old Levi Berg scored twice, with Ochoa, Taitague and Gomez also on the scoresheet."
+          ],
+          "images": [
+            "../assets/guam/source/HYYk_cuW4AA-Hqf.png"
+          ]
+        },
+        {
+          "heading": "Back against Asian opposition",
+          "date": "June 2026",
+          "paragraphs": [
+            "A triangular tournament in Manila brought a 5–1 defeat to the Philippines and 6–1 defeat to Myanmar, showing how much work remained ahead of the next cycle."
+          ],
+          "images": [
+            "../assets/guam/source/HYYoIdpXAAA0ZA3.jpg"
+          ]
+        },
+        {
+          "heading": "The road to 2030 begins at 203rd",
+          "date": "November 2026",
+          "paragraphs": [
+            "The source places Guam 203rd in FIFA's November 2026 ranking, the lowest-ranked full AFC member. Under Ross Awa, the challenge is to rebuild the foundations that made the island Asia's great underdog in 2015."
+          ],
+          "images": [
+            "../assets/guam/source/HYYoY1OWUAAtNmw.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "historical-lineup",
+      "number": "7",
+      "title": "Historical line-up",
+      "subtitle": "A 4-2-3-1 dominated by the 2015 Matao generation",
+      "intro": "The source's XI is built around the generation that transformed Guam's international standing and briefly made the Matao one of Asia's most remarkable football stories.",
+      "lineup": {
+        "formation": "4-2-3-1",
+        "image": "../assets/guam/source/HYdeY7hWAAAyG7g.jpg",
+        "players": [
+          {
+            "position": "GK",
+            "name": "Dallas Jaye",
+            "years": "2012–",
+            "description": "Commanding goalkeeper with extensive American professional experience, twice USL League One Goalkeeper of the Year and a key figure across successive Matao qualifying campaigns.",
+            "image": "../assets/guam/source/HYdesM9XoAAeU9r.png"
+          },
+          {
+            "position": "RB",
+            "name": "Shawn Nicklaw",
+            "years": "2012–2019",
+            "description": "Experienced attacking full-back with spells in Danish and North American football.",
+            "image": "../assets/guam/source/HYdfDAFX0AED_Y9.png"
+          },
+          {
+            "position": "CB",
+            "name": "A.J. DeLaGarza",
+            "years": "2013–2019",
+            "description": "Three-time MLS Cup winner with LA Galaxy and arguably Guam's most accomplished club footballer.",
+            "image": "../assets/guam/source/HYdfJsOXIAAYlyI.png"
+          },
+          {
+            "position": "CB",
+            "name": "Brandon McDonald",
+            "years": "2015–2016",
+            "description": "Experienced MLS defender and scorer of Guam's opening goal against India in 2015.",
+            "image": "../assets/guam/source/HYdfW9VW0AAQ-pH.png"
+          },
+          {
+            "position": "LB",
+            "name": "Alex Lee",
+            "years": "2015–2021",
+            "description": "Versatile defender whose professional experience strengthened the Matao back line.",
+            "image": "../assets/guam/source/HYdfg-EXMAEQAtf.png"
+          },
+          {
+            "position": "DM",
+            "name": "Travis Nicklaw",
+            "years": "2012–2023",
+            "description": "Versatile utility player capable across the back line and midfield.",
+            "image": "../assets/guam/source/HYdgY81XMAAWHSM.png"
+          },
+          {
+            "position": "CM",
+            "name": "John Matkin",
+            "years": "2012–",
+            "description": "Technically accomplished midfielder with experience in the Indian I-League.",
+            "image": "../assets/guam/source/HYdgclSXcAELpQV.png"
+          },
+          {
+            "position": "AM",
+            "name": "Jason Cunliffe",
+            "years": "2006–",
+            "description": "Long-serving captain and the caps and scoring record-holder in the source.",
+            "image": "../assets/guam/source/HYdggiNWoAA0EEf.png"
+          },
+          {
+            "position": "RW",
+            "name": "Ryan Guy",
+            "years": "2012–2016",
+            "description": "Former St Patrick's Athletic and New England Revolution player.",
+            "image": "../assets/guam/source/HYdhTbHXEAAMgza.png"
+          },
+          {
+            "position": "ST",
+            "name": "Marcus Lopez",
+            "years": "2013–",
+            "description": "One of Guam's most productive modern attackers.",
+            "image": "../assets/guam/source/HYdhZ-ZWEAAjBy1.png"
+          },
+          {
+            "position": "LW",
+            "name": "Ian Mariano",
+            "years": "2013–2019",
+            "description": "One of the longest-serving domestic-era fixtures on the flank, with 40 caps in the source.",
+            "image": "../assets/guam/source/HYdhefYWQAEu7L6.png"
+          }
+        ]
+      },
+      "closing": "Brett Maluwelmeng, Douglas Herrick, Dominic Gadia, Mark Chargualaf, Micah Paulino, Dylan Naputi, Joshua Borja and early goalscorer Matthew Naputi are among the notable omissions."
+    },
+    {
+      "id": "records",
+      "number": "8",
+      "title": "Records",
+      "subtitle": "Team, individual and competitive landmarks",
+      "recordGroups": [
+        {
+          "title": "Team records",
+          "items": [
+            "First match: Guam 1–5 Solomon Islands, 2 August 1975.",
+            "Biggest recorded 11-a-side victory: 9–0 v Northern Mariana Islands, 1 April 2007.",
+            "Biggest victory against a FIFA member: 6–0 v American Samoa, 28 March 2026.",
+            "Heaviest defeat: North Korea 21–0 Guam, 11 March 2005."
+          ]
+        },
+        {
+          "title": "Individual records",
+          "items": [
+            "Most caps: Jason Cunliffe, 74.",
+            "Most goals: Jason Cunliffe, 26.",
+            "First World Cup qualifying victory: 1–0 v Turkmenistan, 11 June 2015.",
+            "First Guamanian World Cup qualifying goalscorer: Brandon McDonald v India, 16 June 2015."
+          ]
+        },
+        {
+          "title": "Competitive records",
+          "items": [
+            "Best FIFA ranking: 146th, August 2015.",
+            "Current FIFA ranking in the source: 203rd.",
+            "Best World Cup qualifying performance: Round 2, 2018 & 2022 cycles.",
+            "AFC Asian Cup appearances: 0.",
+            "AFC Challenge Cup appearances: 1, in 2006.",
+            "Best Micronesian Games: runners-up, 1998 (nine-a-side)."
+          ]
+        }
+      ],
+      "images": [
+        "../assets/guam/source/HYdh5JAWYAAybvI.png",
+        "../assets/guam/source/HYdiHMsWIAA_qs5.png",
+        "../assets/guam/source/HYdiSbfX0AE3tJq.png"
+      ]
+    },
+    {
+      "id": "notable-stadiums",
+      "number": "9",
+      "title": "Notable stadiums",
+      "subtitle": "Harmon, Yona, youth infrastructure and a government lawn",
+      "cards": [
+        {
+          "title": "GFA National Training Center",
+          "meta": "Harmon · opened 2002",
+          "text": "The heart of Guamanian football. Its main pitch hosted the historic 2015 World Cup qualifying victories over Turkmenistan and India.",
+          "images": [
+            "../assets/guam/source/HYdjQchWYAAJKTp.jpg",
+            "../assets/guam/source/HYdjSkqXYAA8lLP.jpg"
+          ]
+        },
+        {
+          "title": "LeoPalace Resort",
+          "meta": "Yona",
+          "text": "One of Guam's most unusual football settings. The extensive sports complex has hosted Asian professional training camps and was the venue for Guam's historic 1–0 win over Mongolia in 2009.",
+          "images": [
+            "../assets/guam/source/HYdkJK6XIAAVGjL.png",
+            "../assets/guam/source/HYdkJooXAAAyVY8.png"
+          ]
+        },
+        {
+          "title": "Robbie Webber Youth Pitch",
+          "meta": "GFA complex",
+          "text": "Named after a former young footballer, the pitch embodies Guam's grassroots development and forms part of the centralised GFA infrastructure serving clubs and youth competitions island-wide.",
+          "images": [
+            "../assets/guam/source/HYdkZB0WoAAHdQL.png"
+          ]
+        },
+        {
+          "title": "Ricardo J. Bordallo Governor's Complex lawn",
+          "meta": "Coastal government complex",
+          "text": "An especially unusual football ground: the front lawn of Guam's executive-government complex on a coastal promontory overlooking the Philippine Sea and its coral reefs.",
+          "images": [
+            "../assets/guam/source/HYdkoRYXwAAg7mE.png",
+            "../assets/guam/source/HYdko3GW4AAx0YS.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "road-2030",
+      "number": "10",
+      "title": "2030 FIFA World Cup road",
+      "subtitle": "In contention",
+      "entries": [
+        {
+          "heading": "Guam remain eligible to enter AFC qualifying",
+          "paragraphs": [
+            "Guam is eligible for the 2030 FIFA World Cup. The source places the Matao 203rd in FIFA's November 2026 ranking and at the bottom of the full AFC membership heading into the next qualifying cycle."
+          ],
+          "images": []
+        }
+      ]
+    }
+  ]
+}
