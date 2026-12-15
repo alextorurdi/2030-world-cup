@@ -26,7 +26,7 @@
     ],
     "hashtag": "#From211to1",
     "logo": "../assets/logos/afc/023.png",
-    "fallbackLogo": "asset://img001"
+    "fallbackLogo": "../assets/timor-leste/source/HYhKclxWoAAhrcn.jpg"
   },
   "sections": [
     {
@@ -40,10 +40,10 @@
             "Timor-Leste occupies the eastern half of the island of Timor, the Oecusse enclave and nearby islands. Covering about 15,000 km² and with around 1.4 million inhabitants, it combines Austronesian and Papuan cultural traditions with a strong Portuguese Catholic heritage."
           ],
           "images": [
-            "asset://img002",
-            "asset://img003",
-            "asset://img004",
-            "asset://img005"
+            "../assets/timor-leste/source/HYhNEfJWYAA5bg0.jpg",
+            "../assets/timor-leste/source/HYhNExtXsAE1SqM.jpg",
+            "../assets/timor-leste/source/HYhNFJ-WcAA2FuM.jpg",
+            "../assets/timor-leste/source/HYhNFkAW0AAcTCs.jpg"
           ]
         }
       ]
@@ -61,7 +61,7 @@
             "Portuguese traders reached Timor in the early 16th century, attracted by sandalwood. A permanent colonial administration gradually emerged while Dutch expansion in the west eventually divided the island between two European empires."
           ],
           "images": [
-            "asset://img006"
+            "../assets/timor-leste/source/HYhN8CuWYAEHb4H.jpg"
           ]
         },
         {
@@ -71,7 +71,7 @@
             "Despite Portugal's neutrality in the Second World War, Allied troops entered Portuguese Timor in 1941. Japan subsequently occupied the territory. The war devastated the island before Portuguese colonial administration was restored."
           ],
           "images": [
-            "asset://img007"
+            "../assets/timor-leste/source/HYhOQwaXoAAs12H.jpg"
           ]
         },
         {
@@ -81,7 +81,7 @@
             "Portugal's Carnation Revolution opened the way to decolonisation. Rivalry between Timorese political movements escalated into civil war, from which FRETILIN emerged dominant and proclaimed independence on 28 November 1975."
           ],
           "images": [
-            "asset://img008"
+            "../assets/timor-leste/source/HYhQrOdWQAAgJOV.jpg"
           ]
         },
         {
@@ -91,7 +91,7 @@
             "Indonesia invaded nine days later and formally annexed the territory in 1976. The occupation, never recognised by the United Nations, was marked by armed resistance, repression, famine and a prolonged struggle for international recognition."
           ],
           "images": [
-            "asset://img009"
+            "../assets/timor-leste/source/HYhQ6UhW8AAY6VB.jpg"
           ]
         },
         {
@@ -101,7 +101,7 @@
             "In a UN-organised referendum, 78.5% of voters rejected Indonesian autonomy. Widespread violence was followed by international intervention and a UN transitional administration."
           ],
           "images": [
-            "asset://img010"
+            "../assets/timor-leste/source/HYh36p-XIAE2L0k.jpg"
           ]
         },
         {
@@ -111,7 +111,7 @@
             "Timor-Leste became the first new sovereign state of the 21st century. Xanana Gusmão became the first president, with Mari Alkatiri as prime minister."
           ],
           "images": [
-            "asset://img011"
+            "../assets/timor-leste/source/HYh4UFjXcAASaId.jpg"
           ]
         },
         {
@@ -121,7 +121,7 @@
             "Timor-Leste became ASEAN's 11th member. Political independence had been restored in 2002; full institutional incorporation into Southeast Asia took another 23 years."
           ],
           "images": [
-            "asset://img012"
+            "../assets/timor-leste/source/HYh4hamWMAAFq-A.jpg"
           ]
         }
       ]
@@ -138,7 +138,7 @@
             "Football reached Portuguese Timor through colonial officials, soldiers and settlers. It gradually spread among the Timorese population and became the territory's most popular sport, although the exact date of introduction remains undocumented."
           ],
           "images": [
-            "asset://img013"
+            "../assets/timor-leste/source/HYiI9fXXgAA-9fa.jpg"
           ]
         },
         {
@@ -148,7 +148,7 @@
             "União de Timor was founded in Dili in 1935. Sporting Clube de Timor followed on 25 May 1938, with Sport Dili e Benfica established three days later."
           ],
           "images": [
-            "asset://img014"
+            "../assets/timor-leste/source/HYiJt0BWIAAzR8y.jpg"
           ]
         },
         {
@@ -158,7 +158,7 @@
             "FC Café was founded in Ermera in 1962, reflecting the importance of the coffee-producing interior. Académica de Timor emerged as another significant institution during the decade."
           ],
           "images": [
-            "asset://img015"
+            "../assets/timor-leste/source/HYiXs4XWkAAQZrP.jpg"
           ]
         },
         {
@@ -168,7 +168,7 @@
             "Académica won two editions of the Taça Timor between 1966 and 1968. Sporting Clube de Timor won the documented provincial championship in 1974—the last known champion of Portuguese Timor before the colonial football structure disappeared in the turmoil of 1975."
           ],
           "images": [
-            "asset://img016"
+            "../assets/timor-leste/source/HYiYhu6WsAAdFMw.jpg"
           ]
         },
         {
@@ -178,7 +178,7 @@
             "Timorese football was absorbed into the Indonesian system. Persedil Dili competed in the second tier of the Perserikatan amateur championship and fell just short of the quarter-finals in 1983."
           ],
           "images": [
-            "asset://img017"
+            "../assets/timor-leste/source/HYiY-MlXQAA4LaN.jpg"
           ]
         },
         {
@@ -188,7 +188,7 @@
             "Aitana FC, Zebra de Baucau, Carsae FC and AS Ponta Leste were among the clubs founded during the occupation. Several would later participate in football competitions of the independent state."
           ],
           "images": [
-            "asset://img018"
+            "../assets/timor-leste/source/HYicLjbWUAAPSCc.jpg"
           ]
         },
         {
@@ -198,7 +198,7 @@
             "Football had to be rebuilt after the destruction surrounding Indonesia's withdrawal. A national championship is documented during the UN transitional administration, although its winner remains unknown."
           ],
           "images": [
-            "asset://img019"
+            "../assets/timor-leste/source/HYicdh7WcAA12SW.jpg"
           ]
         },
         {
@@ -208,7 +208,7 @@
             "The Federação de Futebol de Timor-Leste was founded in the year independence was restored. The FFTL entered the Asian football system and was admitted to FIFA at the 2005 Congress in Marrakech."
           ],
           "images": [
-            "asset://img020"
+            "../assets/timor-leste/source/HYidf-oXwAM-FRE.jpg"
           ]
         },
         {
@@ -218,7 +218,7 @@
             "A national championship was organised in 2004, with Café FC of Ermera and Zebra de Baucau among the protagonists. A Superliga followed in 2006, but early national competitions suffered institutional and financial instability."
           ],
           "images": [
-            "asset://img021"
+            "../assets/timor-leste/source/HYi4eIJWwAA-c7D.jpg"
           ]
         },
         {
@@ -228,7 +228,7 @@
             "The Taça Digicel represented another attempt at nationwide competition, combining regionalised groups with knockout rounds and anticipating the creation of a permanent league."
           ],
           "images": [
-            "asset://img022"
+            "../assets/timor-leste/source/HYi4v7MXMAAU-49.jpg"
           ]
         },
         {
@@ -238,7 +238,7 @@
             "With government support, the Liga Futebol Amadora was established in 2015. Qualifying competitions determined the participants in two divisions, with eight clubs entering the inaugural top-flight season."
           ],
           "images": [
-            "asset://img023"
+            "../assets/timor-leste/source/HYi5BYpXgAAzAzq.jpg"
           ]
         },
         {
@@ -248,7 +248,7 @@
             "Sport Laulara e Benfica became the first LFA champion. AS Ponta Leste won the Taça 12 de Novembro and then beat Benfica 2–1 in Maliana to claim the inaugural Supertaça."
           ],
           "images": [
-            "asset://img024"
+            "../assets/timor-leste/source/HYi5Q2XWYAAMBv1.jpg"
           ]
         },
         {
@@ -258,7 +258,7 @@
             "Karketu Dili won their first national championship while Atlético Ultramar lifted the cup. Carsae FC, the cup runners-up, later adopted the name Boavista FC Timor-Leste."
           ],
           "images": [
-            "asset://img025"
+            "../assets/timor-leste/source/HYi59egXUAElaNu.jpg"
           ]
         },
         {
@@ -268,7 +268,7 @@
             "Boavista won the national championship, adding another Portuguese-inspired identity to the honours list. Atlético Ultramar retained the national cup by beating Assalam 3–2."
           ],
           "images": [
-            "asset://img026"
+            "../assets/timor-leste/source/HYi6FbXXIAAiBfU.jpg"
           ]
         },
         {
@@ -278,7 +278,7 @@
             "Lalenok United won the league, national cup and Supertaça, completing the first national treble of the modern league era."
           ],
           "images": [
-            "asset://img027"
+            "../assets/timor-leste/source/HYi6UAgW0AEvkkI.jpg"
           ]
         },
         {
@@ -288,7 +288,7 @@
             "Lalenok became the first Timorese club to play in the AFC Cup. They led PSM Makassar early in Bali before losing 4–1; a 3–1 defeat in Bogor ended the continental debut."
           ],
           "images": [
-            "asset://img028"
+            "../assets/timor-leste/source/HYi6himWwAAIHCK.jpg"
           ]
         },
         {
@@ -298,7 +298,7 @@
             "COVID-19 prevented the 2020 league from being held, although Lalenok retained the Taça 12 de Novembro and won the Copa FFTL. Karketu returned to the summit with the 2021 championship."
           ],
           "images": [
-            "asset://img029"
+            "../assets/timor-leste/source/HYi6s0fWMAAhdwK.jpg"
           ]
         },
         {
@@ -308,7 +308,7 @@
             "No championship was held in 2022, Karketu won again in 2023 and another interruption followed in 2024. The Copa FFTL provided competitive football during the latter year."
           ],
           "images": [
-            "asset://img030"
+            "../assets/timor-leste/source/HYi68GfWMAEAE4q.jpg"
           ]
         },
         {
@@ -318,7 +318,7 @@
             "The reorganised Liga Futebol Timor-Leste returned and Karketu secured a fourth national championship, consolidating its position as the most successful club of the modern league era."
           ],
           "images": [
-            "asset://img031"
+            "../assets/timor-leste/source/HYi7FPRW4AAn453.jpg"
           ]
         },
         {
@@ -328,7 +328,7 @@
             "Emmanuel FC beat Karketu 1–0 at the Estádio Municipal de Dili. Ghanaian Vincer Koko Nortey scored the decisive goal in the inaugural final."
           ],
           "images": [
-            "asset://img032"
+            "../assets/timor-leste/source/HYi7bp-WUAA00Hl.jpg"
           ]
         },
         {
@@ -338,7 +338,7 @@
             "The inaugural modern champions resurged spectacularly. Benfica Laulara went unbeaten through the nine-round league, winning eight matches and conceding only two goals to take their second title."
           ],
           "images": [
-            "asset://img033"
+            "../assets/timor-leste/source/HYi8GEuXcAACNom.jpg"
           ]
         },
         {
@@ -348,7 +348,7 @@
             "Karketu Dili represented Timor-Leste in the AFC Challenge League preliminaries and lost narrowly 2–1 away to Brunei's Kasuka FC."
           ],
           "images": [
-            "asset://img034"
+            "../assets/timor-leste/source/HYi8Ur_XEAAFgjU.jpg"
           ]
         }
       ]
@@ -364,7 +364,7 @@
           "meta": "10 clubs in 2026",
           "text": "The top flight used a single league table from May to July in 2026. The bottom four clubs were relegated.",
           "images": [
-            "asset://img035"
+            "../assets/timor-leste/source/HYi8pE0XMAA-Ht_.jpg"
           ]
         },
         {
@@ -372,7 +372,7 @@
           "meta": "10 clubs · two groups of five",
           "text": "Group winners Santo António and Hibers Dili earned promotion before contesting the championship final, won by Santo António on penalties.",
           "images": [
-            "asset://img036"
+            "../assets/timor-leste/source/HYi-6QJWwAABa0S.jpg"
           ]
         },
         {
@@ -380,7 +380,7 @@
           "meta": "National knockout",
           "text": "The cup commemorates the victims of the 1991 Santa Cruz massacre and is traditionally organised as a nationwide knockout competition.",
           "images": [
-            "asset://img037"
+            "../assets/timor-leste/source/HYnL9brWsAAC2iD.png"
           ]
         },
         {
@@ -388,7 +388,7 @@
           "meta": "Introduced in 2026",
           "text": "The inaugural edition involved 13 clubs in four groups. Group winners advanced to two-legged semi-finals before a single-match final.",
           "images": [
-            "asset://img038"
+            "../assets/timor-leste/source/HYnMOijWIAAzLto.png"
           ]
         },
         {
@@ -396,7 +396,7 @@
           "meta": "Season opener",
           "text": "The Supertaça is a single match between the Liga Futebol Timor-Leste champion and the Taça 12 de Novembro winner, or the cup runner-up when one club wins both competitions.",
           "images": [
-            "asset://img039"
+            "../assets/timor-leste/source/HYnXkCQWUAAkoKP.png"
           ]
         },
         {
@@ -404,7 +404,7 @@
           "meta": "One preliminary-stage berth in 2026/27",
           "text": "Timor-Leste has one preliminary-stage place, subject to licensing and entry requirements.",
           "images": [
-            "asset://img040"
+            "../assets/timor-leste/source/HYn91zRXAAAL1ER.jpg"
           ]
         },
         {
@@ -412,8 +412,8 @@
           "meta": "Asian club pathway",
           "text": "The source's pathway sends the AFC Challenge League winner and runner-up into the next AFC Champions League Two, whose winner reaches the following AFC Champions League Elite preliminary stage.",
           "images": [
-            "asset://img041",
-            "asset://img042"
+            "../assets/timor-leste/source/HYn-dA1XAAAzMS7.jpg",
+            "../assets/timor-leste/source/HYn-fAhXgAE2nTL.jpg"
           ]
         }
       ]
@@ -429,7 +429,7 @@
           "meta": "Champions 2017, 2021, 2023, 2025",
           "text": "The dominant force of modern Timorese football, Karketu hold the national league record and became the country's latest representative in Asian club competition.",
           "images": [
-            "asset://img043"
+            "../assets/timor-leste/source/HYn_AMOWYAEWgWd.png"
           ]
         },
         {
@@ -437,7 +437,7 @@
           "meta": "Laulara, Aileu · champions 2016 & 2026",
           "text": "Its Portuguese-inspired identity reflects the country's football heritage. The club's titles frame the first decade of the modern national league.",
           "images": [
-            "asset://img044"
+            "../assets/timor-leste/source/HYn_hCdW8AAg8b2.png"
           ]
         },
         {
@@ -445,7 +445,7 @@
           "meta": "Formerly Carsae FC · champions 2018",
           "text": "Founded as Carsae FC in 1986, the club reached the national cup final in 2017, adopted the identity of Porto's historic chequered club and then became national champion.",
           "images": [
-            "asset://img045"
+            "../assets/timor-leste/source/HYn_v-OW4AA8slL.png"
           ]
         },
         {
@@ -453,7 +453,7 @@
           "meta": "2019 national treble",
           "text": "Lalenok won the league, two consecutive national cups and the Supertaça, then became the first Timorese club to play in the AFC Cup.",
           "images": [
-            "asset://img046"
+            "../assets/timor-leste/source/HYn_-6PWgAErL6H.png"
           ]
         },
         {
@@ -461,10 +461,10 @@
           "meta": "Atlético Ultramar · AS Ponta Leste · Café de Ermera · Zebra de Baucau",
           "text": "Knockout specialists in Dili and historic regional clubs beyond the capital embody a football culture whose roots predate independence by decades.",
           "images": [
-            "asset://img047",
-            "asset://img048",
-            "asset://img049",
-            "asset://img050"
+            "../assets/timor-leste/source/HYoARf_WsAAKQx8.png",
+            "../assets/timor-leste/source/HYoAegTWIAA-dYO.png",
+            "../assets/timor-leste/source/HYoBmNzXwAAtbF0.png",
+            "../assets/timor-leste/source/HYoB0O5WUAE5dQm.png"
           ]
         }
       ]
@@ -482,7 +482,7 @@
             "Only ten months after independence, Timor-Leste faced Sri Lanka in Colombo in Asian Cup qualifying. They took a surprise early lead before losing an encouraging match 3–2."
           ],
           "images": [
-            "asset://img051"
+            "../assets/timor-leste/source/HYoCFn0WEAAiF4Z.png"
           ]
         },
         {
@@ -492,7 +492,7 @@
             "A 3–0 defeat to Chinese Taipei ended the campaign, but participation itself was significant for a country still rebuilding its institutions after occupation."
           ],
           "images": [
-            "asset://img052"
+            "../assets/timor-leste/source/HYoCSM_X0AAoyqa.jpg"
           ]
         },
         {
@@ -502,7 +502,7 @@
             "Timor-Leste lost all four group matches in their inaugural Southeast Asian Championship. A narrow 2–1 defeat to the Philippines offered one of the few encouraging moments."
           ],
           "images": [
-            "asset://img053"
+            "../assets/timor-leste/source/HYoCdvqWYAA_zn3.jpg"
           ]
         },
         {
@@ -512,7 +512,7 @@
             "Timor-Leste joined the inaugural Lusophony Games in Macao, linking the young republic's sporting identity to the wider Portuguese-speaking world."
           ],
           "images": [
-            "asset://img054"
+            "../assets/timor-leste/source/HYoC3dZWQAAX8Om.png"
           ]
         },
         {
@@ -522,7 +522,7 @@
             "The ASEAN qualifying campaign ended without a win. Adélio Guterres emerged as one of the first recognisable scorers, finding the net three times during the period."
           ],
           "images": [
-            "asset://img055"
+            "../assets/timor-leste/source/HYoDWT3WQAA9Ffe.jpg"
           ]
         },
         {
@@ -532,7 +532,7 @@
             "Hong Kong won 3–2 in Bali and 8–1 in Hong Kong in the South Africa 2010 cycle. Brazilian Ary scored all three Timorese goals across the tie."
           ],
           "images": [
-            "asset://img056"
+            "../assets/timor-leste/source/HYoDsGlXcAAPjb7.png"
           ]
         },
         {
@@ -542,7 +542,7 @@
             "Timor-Leste drew Cambodia 2–2 in Phnom Penh, their first recorded senior international draw. Defeats elsewhere kept them out of the ASEAN Championship."
           ],
           "images": [
-            "asset://img057"
+            "../assets/timor-leste/source/HYoD_L0WMAADeap.jpg"
           ]
         },
         {
@@ -552,7 +552,7 @@
             "Three defeats ended the 2010 ASEAN qualifying campaign. Nepal then eliminated Timor-Leste from Brazil 2014 qualifying with 2–1 and 5–0 victories in Kathmandu."
           ],
           "images": [
-            "asset://img058"
+            "../assets/timor-leste/source/HYoEjuAW4AEK9rG.png"
           ]
         },
         {
@@ -562,7 +562,7 @@
             "The federation began recruiting Brazilian footballers in an attempt to accelerate national-team development through players with stronger professional backgrounds."
           ],
           "images": [
-            "asset://img059"
+            "../assets/timor-leste/source/HYoE2y7WYAAHLGG.png"
           ]
         },
         {
@@ -572,7 +572,7 @@
             "Timor-Leste defeated Cambodia 5–1, then beat Laos 3–1 four days later. The team suddenly possessed a much more dangerous attack."
           ],
           "images": [
-            "asset://img060"
+            "../assets/timor-leste/source/HYoFCzQWwAAglX-.png"
           ]
         },
         {
@@ -582,7 +582,7 @@
             "Six points were not enough to qualify. Brazilian Murilo de Almeida had transformed the attacking level, but Myanmar and Laos finished ahead."
           ],
           "images": [
-            "asset://img061"
+            "../assets/timor-leste/source/HYoIdi3XAAAi3Cx.jpg"
           ]
         },
         {
@@ -592,7 +592,7 @@
             "Murilo scored three in a 4–2 win over Brunei. A draw with Myanmar followed, but defeats later in the campaign again prevented qualification."
           ],
           "images": [
-            "asset://img062"
+            "../assets/timor-leste/source/HYoIrJ_WIAArZ8R.png"
           ]
         },
         {
@@ -602,7 +602,7 @@
             "The Estádio Municipal hosted Timor-Leste's first 2018 World Cup qualifier. The hosts won 4–1, with local striker Chiquito do Carmo scoring twice."
           ],
           "images": [
-            "asset://img063"
+            "../assets/timor-leste/source/HYoI2XtXYAAKAWa.jpg"
           ]
         },
         {
@@ -612,7 +612,7 @@
             "A 1–0 win in Ulaanbaatar appeared to send Timor-Leste into Round Two and pushed them to a record 146th in the FIFA ranking. The foundations of the rise would soon unravel."
           ],
           "images": [
-            "asset://img064"
+            "../assets/timor-leste/source/HYoJeYBXwAARaC_.png"
           ]
         },
         {
@@ -622,7 +622,7 @@
             "Timor-Leste opened with 1–1 draws against Malaysia and Palestine before the gap to stronger Asian opponents became clear, culminating in a 10–0 home defeat to Saudi Arabia."
           ],
           "images": [
-            "asset://img065"
+            "../assets/timor-leste/source/HYoJ1CuWAAAd4_S.png"
           ]
         },
         {
@@ -632,7 +632,7 @@
             "The AFC and FIFA began investigating several Brazil-born internationals, focusing on whether their naturalisation and ancestry documentation met national-team eligibility requirements."
           ],
           "images": [
-            "asset://img066"
+            "../assets/timor-leste/source/HYoKISIXgAEOjt2.png"
           ]
         },
         {
@@ -642,7 +642,7 @@
             "Chinese Taipei eliminated Timor-Leste from 2019 Asian Cup qualifying, while three narrow defeats ended another unsuccessful ASEAN campaign."
           ],
           "images": [
-            "asset://img067"
+            "../assets/timor-leste/source/HYoKZtUXIAAsrob.png"
           ]
         },
         {
@@ -652,7 +652,7 @@
             "Timor-Leste lost 4–0 to Brunei before drawing eventual champions Nepal 0–0 and finishing bottom of their three-team group."
           ],
           "images": [
-            "asset://img068"
+            "../assets/timor-leste/source/HYoKoACXQAAYFxv.png"
           ]
         },
         {
@@ -662,7 +662,7 @@
             "The AFC concluded that 12 Brazil-born players had been registered using falsified documentation about Timorese ancestry; nine had appeared under AFC or FIFA jurisdiction. The FFTL was excluded from the 2023 Asian Cup and ordered to forfeit 29 matches."
           ],
           "images": [
-            "asset://img069"
+            "../assets/timor-leste/source/HYoLs5iWMAE13Mo.jpg"
           ]
         },
         {
@@ -672,7 +672,7 @@
             "Timor-Leste had to rebuild. At the CTFA International Tournament in Taipei, defeats in the opening matches were followed by a 1–0 victory over the Philippines."
           ],
           "images": [
-            "asset://img070"
+            "../assets/timor-leste/source/HYoMRuTWIAEws25.png"
           ]
         },
         {
@@ -682,7 +682,7 @@
             "Henrique Cruz scored twice in a 3–1 win over Brunei. Despite losing the second leg 1–0, Timor-Leste qualified for the ASEAN Championship for the first time since 2004."
           ],
           "images": [
-            "asset://img071"
+            "../assets/timor-leste/source/HYoMdfqWQAA1Ese.jpg"
           ]
         },
         {
@@ -692,7 +692,7 @@
             "Four defeats exposed the remaining gap, although Rufino Gama scored twice and the Emerald Crocodiles occasionally showed attacking promise."
           ],
           "images": [
-            "asset://img072"
+            "../assets/timor-leste/source/HYoMmzKXkAAjqNQ.jpg"
           ]
         },
         {
@@ -702,7 +702,7 @@
             "Malaysia won 7–1 and 5–1 in Kuala Lumpur. João Pedro and Rufino Gama scored Timor-Leste's goals in a 12–2 aggregate defeat."
           ],
           "images": [
-            "asset://img073"
+            "../assets/timor-leste/source/HYoMya2WYAAml2i.png"
           ]
         },
         {
@@ -712,7 +712,7 @@
             "Timor-Leste entered after Brunei withdrew. They lost all four matches without scoring, but the tournament gave valuable experience to a young generation including Mouzinho and Paulo Gali Freitas."
           ],
           "images": [
-            "asset://img074"
+            "../assets/timor-leste/source/HYoNEikXoAE8FFY.jpg"
           ]
         },
         {
@@ -722,7 +722,7 @@
             "Brunei won the first leg of ASEAN qualifying 6–2. Mouzinho scored the winner in the return, but the aggregate result remained 6–3."
           ],
           "images": [
-            "asset://img075"
+            "../assets/timor-leste/source/HYoNQdbWgAA68iI.png"
           ]
         },
         {
@@ -732,7 +732,7 @@
             "Chinese Taipei defeated Timor-Leste 4–0 and 3–0 in Kaohsiung, eliminating them before the group stage."
           ],
           "images": [
-            "asset://img076"
+            "../assets/timor-leste/source/HYoNhO0WoAEwI8p.png"
           ]
         },
         {
@@ -742,7 +742,7 @@
             "Under Chilean coach Simón Elissetche, João Pedro scored a hat-trick in a 4–1 win over Mongolia in Bali in the first leg of the 2027 Asian Cup playoff."
           ],
           "images": [
-            "asset://img077"
+            "../assets/timor-leste/source/HYoNrxPXAAAiVoJ.jpg"
           ]
         },
         {
@@ -752,7 +752,7 @@
             "Mongolia won the return 2–0 in Ulaanbaatar, but Timor-Leste survived 4–3 on aggregate to reach the final group stage of Asian Cup qualifying for the first time."
           ],
           "images": [
-            "asset://img078"
+            "../assets/timor-leste/source/HYoN2tqXEAAnSO_.jpg"
           ]
         },
         {
@@ -762,7 +762,7 @@
             "Paulo Gali Freitas scored the only goal against Brunei in Bandar Seri Begawan before a goalless draw in Chonburi secured qualification for the ASEAN Championship."
           ],
           "images": [
-            "asset://img079"
+            "../assets/timor-leste/source/HYoN_ItXAAA_mUq.png"
           ]
         },
         {
@@ -772,7 +772,7 @@
             "The finals opened with a 10–0 defeat to Thailand. Timor-Leste then led Malaysia 2–1 at half-time before the hosts recovered to win 3–2."
           ],
           "images": [
-            "asset://img080"
+            "../assets/timor-leste/source/HYoOH5VWUAAvWDy.png"
           ]
         },
         {
@@ -782,7 +782,7 @@
             "After further ASEAN defeats and a narrow opening loss in Asian Cup qualifying, Timor-Leste defeated Maldives 1–0 in Darwin—their first victory in the final round of Asian Cup qualifying."
           ],
           "images": [
-            "asset://img081"
+            "../assets/timor-leste/source/HYoOXlwXAAAz2BR.jpg"
           ]
         },
         {
@@ -792,7 +792,7 @@
             "Two defeats to the Philippines and a 5–0 home loss to Tajikistan followed. A 2–1 defeat in Maldives left Timor-Leste bottom with three points from six matches."
           ],
           "images": [
-            "asset://img082"
+            "../assets/timor-leste/source/HYoOt4uWwAA0sJL.jpg"
           ]
         },
         {
@@ -802,7 +802,7 @@
             "Under Portuguese coach José Pedro Alves Salazar, Timor-Leste beat Brunei 3–0 away and 3–1 in the return leg for an emphatic 6–1 aggregate victory."
           ],
           "images": [
-            "asset://img083"
+            "../assets/timor-leste/source/HYoO75wW4AE7A9S.jpg"
           ]
         },
         {
@@ -812,7 +812,7 @@
             "Timor-Leste lost 7–0 to Vietnam, 2–0 to Singapore, 3–0 to Indonesia and 3–0 to Cambodia, completing a fifth ASEAN Championship finals appearance without earning their first point."
           ],
           "images": [
-            "asset://img084"
+            "../assets/timor-leste/source/HYoPIsPXUAAJeLj.jpg"
           ]
         },
         {
@@ -822,7 +822,7 @@
             "Timor-Leste lost 2–0 to Myanmar before goals from João Pedro and Bakhito earned a 2–2 draw with Cambodia in Hong Kong."
           ],
           "images": [
-            "asset://img085"
+            "../assets/timor-leste/source/HYoPZc1WcAA8pUW.png"
           ]
         },
         {
@@ -832,8 +832,8 @@
             "The source places Timor-Leste 202nd in the world. With a young generation, a developing national league and growing regional opportunities, the challenge is turning occasional breakthroughs into sustained progress."
           ],
           "images": [
-            "asset://img086",
-            "asset://img087"
+            "../assets/timor-leste/source/HYoPkr8XQAEcWti.png",
+            "../assets/timor-leste/source/HYoPyvYWIAAhsGy.png"
           ]
         }
       ]
@@ -846,84 +846,84 @@
       "intro": "The source explicitly excludes players involved in the eligibility scandal and builds the XI around footballers whose international eligibility is not implicated by that episode.",
       "lineup": {
         "formation": "4-3-3",
-        "image": "asset://img088",
+        "image": "../assets/timor-leste/source/HYqwnC9XwAAENTz.jpg",
         "players": [
           {
             "position": "GK",
             "name": "Ramos Maxanches",
             "years": "2014–2016",
             "description": "Most-capped goalkeeper in Timor-Leste history and first choice during the mid-2010s.",
-            "image": "asset://img089"
+            "image": "../assets/timor-leste/source/HYqykXjWAAAbzDQ.jpg"
           },
           {
             "position": "RB",
             "name": "Alfredo Esteves",
             "years": "2004–2008",
             "description": "Standout defender of the early years who played professionally, including in the United States.",
-            "image": "asset://img090"
+            "image": "../assets/timor-leste/source/HYqzJvBWoAA0YpK.png"
           },
           {
             "position": "CB",
             "name": "Adelino Trindade",
             "years": "2010–2018",
             "description": "Veteran defender who witnessed both the rise and rebuilding of the national team.",
-            "image": "asset://img091"
+            "image": "../assets/timor-leste/source/HYqzZlKXEAAu8PL.png"
           },
           {
             "position": "CB",
             "name": "Filomeno Junior",
             "years": "2018–",
             "description": "Versatile footballer capable of contributing in defence and midfield.",
-            "image": "asset://img092"
+            "image": "../assets/timor-leste/source/HYq0hOdWYAAno2L.jpg"
           },
           {
             "position": "LB",
             "name": "Nelson Viegas",
             "years": "2016–",
             "description": "Experienced and versatile defensive presence across several international cycles.",
-            "image": "asset://img093"
+            "image": "../assets/timor-leste/source/HYq0t0tXEAAyK4m.jpg"
           },
           {
             "position": "DM",
             "name": "Eusebio de Almeida",
             "years": "2007–2015",
             "description": "One of the pioneers of Timorese football in World Cup qualifying.",
-            "image": "asset://img094"
+            "image": "../assets/timor-leste/source/HYq2LXtXUAAaHGM.png"
           },
           {
             "position": "CM",
             "name": "Nataniel Reis",
             "years": "2014–2018",
             "description": "Experienced midfield organiser.",
-            "image": "asset://img095"
+            "image": "../assets/timor-leste/source/HYq2YhUXIAEw-xn.png"
           },
           {
             "position": "CM",
             "name": "Anggisu Barbosa",
             "years": "2008–2016",
             "description": "Veteran international and one of the standout players of the early era.",
-            "image": "asset://img096"
+            "image": "../assets/timor-leste/source/HYq2uV7W4AAMs11.png"
           },
           {
             "position": "RW",
             "name": "Paulo Gali Freitas",
             "years": "2018–",
             "description": "Talented winger who established himself in Indonesian professional football.",
-            "image": "asset://img097"
+            "image": "../assets/timor-leste/source/HYq3GT_XAAA5HMD.jpg"
           },
           {
             "position": "CF",
             "name": "João Pedro",
             "years": "2018–",
             "description": "All-time top scorer in the source and the modern attacking reference.",
-            "image": "asset://img098"
+            "image": "../assets/timor-leste/source/HYq3K2SW0AAuF3O.jpg"
           },
           {
             "position": "LW",
             "name": "Rufino Gama",
             "years": "2016–2022",
             "description": "One of the country's most prolific internationals.",
-            "image": "asset://img099"
+            "image": "../assets/timor-leste/source/HYq3QtlWwAAaxga.png"
           }
         ]
       },
@@ -955,8 +955,8 @@
         }
       ],
       "images": [
-        "asset://img100",
-        "asset://img101"
+        "../assets/timor-leste/source/HYq3slRWgAEHaqb.png",
+        "../assets/timor-leste/source/HYq4E4WW8AAo9wA.png"
       ]
     },
     {
@@ -970,8 +970,8 @@
           "meta": "Dili · National Stadium",
           "text": "The symbolic home of Timorese football. It hosted the inaugural Russia 2018 World Cup qualifier and remains the country's main football venue.",
           "images": [
-            "asset://img102",
-            "asset://img103"
+            "../assets/timor-leste/source/HYq5BbaWMAA46AX.png",
+            "../assets/timor-leste/source/HYq5CPWW8AA9SgQ.png"
           ]
         },
         {
@@ -979,8 +979,8 @@
           "meta": "Bobonaro · near the Indonesian border",
           "text": "An important venue beyond the capital. It hosted the inaugural Supertaça of the modern league era in 2016.",
           "images": [
-            "asset://img104",
-            "asset://img105"
+            "../assets/timor-leste/source/HYq53usWYAAqHop.png",
+            "../assets/timor-leste/source/HYq6YcQXgAAoxU4.jpg"
           ]
         },
         {
@@ -988,8 +988,8 @@
           "meta": "Baucau",
           "text": "The stadium in Timor-Leste's second-largest city and the historic Zebra football tradition represent the country's long sporting history outside Dili.",
           "images": [
-            "asset://img106",
-            "asset://img107"
+            "../assets/timor-leste/source/HYq6lk_WYAA7Ml6.png",
+            "../assets/timor-leste/source/HYq66BIXoAAnYAf.jpg"
           ]
         },
         {
@@ -997,8 +997,8 @@
           "meta": "Ermera · mountainous interior",
           "text": "A distinctive venue with a high curved red roof above a blue central stand, set against Timor-Leste's tropical mountain landscape.",
           "images": [
-            "asset://img108",
-            "asset://img109"
+            "../assets/timor-leste/source/HYq7K7vW4AA7gzA.jpg",
+            "../assets/timor-leste/source/HYq7euzXUAAxGmv.png"
           ]
         }
       ]
