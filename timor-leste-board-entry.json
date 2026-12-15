@@ -1,0 +1,11 @@
+{
+  "name": "Timor-Leste",
+  "associationName": "Football Federation of Timor-Leste",
+  "code": "TLS",
+  "flag": "🇹🇱",
+  "confederation": "afc",
+  "status": "active",
+  "logo": "./assets/logos/afc/023.png",
+  "page": "./associations/timor-leste.html",
+  "note": "In contention for qualification to the 2030 FIFA World Cup."
+}
