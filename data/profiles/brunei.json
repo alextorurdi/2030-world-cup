@@ -1,0 +1,957 @@
+{
+  "meta": {
+    "title": "Brunei · The 211 Files",
+    "description": "Brunei in The 211 Files: country, football origins, competitions, clubs, national-team history, historical XI, records, stadiums and the road to 2030.",
+    "source": {
+      "label": "Supplied Brunei thread export",
+      "file": "Brunei.docx",
+      "imageCount": 28
+    },
+    "sourceNote": "The supplied DOCX contains 27 directly recoverable X-media assets and explicitly cites Wikimedia Commons for Wardun Yussof. Other archival/web image references in the thread are retained as source context rather than silently replaced."
+  },
+  "hero": {
+    "series": "THE 211 FILES",
+    "fileNumber": "#024",
+    "country": "Brunei",
+    "flag": "🇧🇳",
+    "association": "Football Association of Brunei Darussalam (FABD)",
+    "founded": "1956",
+    "fifa": "1972",
+    "confederation": "AFC",
+    "status": "In contention",
+    "statusClass": "active",
+    "worldCupAppearances": "0",
+    "bestRecords": [
+      "ASEAN Championship: Group stage, 1996 & 2022",
+      "AFC Solidarity Cup: 4th, 2016"
+    ],
+    "hashtag": "#From211to1",
+    "logo": "../assets/logos/afc/024.webp",
+    "fallbackLogo": "../assets/logos/afc/024.webp"
+  },
+  "sections": [
+    {
+      "id": "country",
+      "number": "1",
+      "title": "Country",
+      "subtitle": "A wealthy two-part sultanate on Borneo's northern coast",
+      "entries": [
+        {
+          "paragraphs": [
+            "Brunei Darussalam occupies two separate territories on Borneo's northern coast. Covering 5,765 km² and home to around 460,000 people, the sultanate combines a predominantly Malay Muslim society with immense oil wealth and extensive tropical rainforests."
+          ],
+          "images": [
+            "../assets/brunei/source/HYwek_uWMAAsi60.jpg",
+            "../assets/brunei/source/HYwelY9WIAAxXBX.jpg",
+            "../assets/brunei/source/HYwelzxXUAEW6t4.jpg",
+            "../assets/brunei/source/HYwemMiWsAAReIV.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "recent-history",
+      "number": "2",
+      "title": "Recent history",
+      "subtitle": "From regional empire to oil-rich sovereign monarchy",
+      "entries": [
+        {
+          "heading": "Regional power",
+          "date": "15th–16th centuries",
+          "paragraphs": [
+            "The Sultanate of Brunei reached its zenith during the 15th and 16th centuries, extending its influence across northern Borneo and parts of the Philippines before European colonial expansion and internal disputes gradually eroded its regional power."
+          ],
+          "images": []
+        },
+        {
+          "heading": "Territorial contraction",
+          "date": "1841–1890",
+          "paragraphs": [
+            "The emergence of James Brooke's Sarawak in 1841 accelerated Brunei's territorial decline. Brunei became a British protectorate in 1888, and the loss of Limbang to Sarawak in 1890 divided the surviving sultanate into its present two territories."
+          ],
+          "images": []
+        },
+        {
+          "heading": "Oil changes everything",
+          "date": "1906–1929",
+          "paragraphs": [
+            "A British Resident assumed extensive administrative powers in 1906. The discovery of commercially exploitable oil at Seria in 1929 transformed Brunei's economic prospects and laid the foundations of the modern petroleum-dependent state."
+          ],
+          "images": [
+            "../assets/brunei/source/HYwfXJEWQAAOnt-.jpg"
+          ]
+        },
+        {
+          "heading": "Internal self-government",
+          "date": "1959–1963",
+          "paragraphs": [
+            "The 1959 constitution granted internal self-government. An armed uprising in December 1962 was suppressed with British assistance, and Brunei subsequently declined to join the Federation of Malaysia when it was established in 1963."
+          ],
+          "images": [
+            "../assets/brunei/source/HYwf5TJWkAAk_Ay.jpg"
+          ]
+        },
+        {
+          "heading": "Full sovereignty",
+          "date": "1967–1984",
+          "paragraphs": [
+            "Hassanal Bolkiah succeeded his father as sultan in 1967. On 1 January 1984 Brunei recovered full sovereignty, joined ASEAN six days later and entered the United Nations that September."
+          ],
+          "images": [
+            "../assets/brunei/source/HYwgLTrXgAAYWHD.jpg"
+          ]
+        },
+        {
+          "heading": "Melayu Islam Beraja",
+          "paragraphs": [
+            "Brunei remains an absolute monarchy governed under the national philosophy of Melayu Islam Beraja (Malay Islamic Monarchy). Petroleum wealth supports extensive public services, while economic diversification remains a major long-term challenge."
+          ],
+          "images": [
+            "../assets/brunei/source/HYwgc0jXIAA1vji.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "football-origins",
+      "number": "3",
+      "title": "Football origins",
+      "subtitle": "Oil towns, the Borneo Cup, Malaysia and the rise of DPMM",
+      "entries": [
+        {
+          "heading": "Football grows under British protection",
+          "paragraphs": [
+            "Football developed particularly around the oil industry in Belait. European employees, local workers, schools and recreational associations helped establish the game long before the creation of a national federation."
+          ],
+          "images": []
+        },
+        {
+          "heading": "Brunei Shell Recreation Club",
+          "date": "1946",
+          "paragraphs": [
+            "One of the oldest surviving sporting institutions is the Brunei Shell Recreation Club in Seria, established in 1946. The football culture of Seria and Kuala Belait initially developed separately from that of the capital."
+          ],
+          "images": []
+        },
+        {
+          "heading": "Brunei State Amateur Football Association",
+          "date": "1952–1956",
+          "paragraphs": [
+            "British and Dutch employees of the British Malayan Petroleum Company helped establish the Brunei State Amateur Football Association in 1952, with the Sultan as royal patron. The association was formally registered on 12 March 1956 and gazetted three days later."
+          ],
+          "images": []
+        },
+        {
+          "heading": "An unusual English affiliation",
+          "date": "1950s",
+          "paragraphs": [
+            "The BSAFA initially maintained an affiliation with England's Football Association rather than the emerging Asian football structure. It operated from Belait and even incorporated teams from Miri, while Brunei Town maintained a separate amateur association."
+          ],
+          "images": []
+        },
+        {
+          "heading": "First inter-territorial encounters",
+          "date": "1959–1960",
+          "paragraphs": [
+            "A Belait District selection lost 2–0 to Sandakan on 25 October 1959. On 23 January 1960 a Brunei selection defeated Kuching 3–1 at the Shell Recreation Club in Seria, laying foundations for the competition that would dominate the calendar for decades."
+          ],
+          "images": []
+        },
+        {
+          "heading": "The Borneo Cup",
+          "date": "1960–1968",
+          "paragraphs": [
+            "The Borneo Cup brought together Sarawak, North Borneo and Brunei. Brunei joined in 1961 and immediately finished runners-up before finally winning the competition on home soil in 1968."
+          ],
+          "images": []
+        },
+        {
+          "heading": "AFC and FIFA membership",
+          "date": "1969–1972",
+          "paragraphs": [
+            "Brunei's Borneo Cup participation nearly ended in 1969 because of its lack of international affiliation. Provisional recognition kept the competition alive; AFC membership followed in 1970 and FIFA membership in 1972."
+          ],
+          "images": []
+        },
+        {
+          "heading": "Institutional football",
+          "date": "1960s–1970s",
+          "paragraphs": [
+            "Domestic football revolved around district, institutional and recreational teams such as Public Works, Belait Police, Panaga Club, Malay Club, Brunei Shell, Chinese Club and schools."
+          ],
+          "images": []
+        },
+        {
+          "heading": "Armed Forces, Indera and Kota Ranger",
+          "date": "1961–1978",
+          "paragraphs": [
+            "The Royal Brunei Armed Forces' football institution dates to 1961. Indera emerged in 1970 and Kota Ranger followed in 1978; all would become major domestic forces."
+          ],
+          "images": [
+            "../assets/brunei/source/HZky0UmX0AAJCiR.png"
+          ]
+        },
+        {
+          "heading": "District championships",
+          "date": "1975 onward",
+          "paragraphs": [
+            "Belait created a district championship for the Chung Pah Hing Cup in 1975. Fifteen teams played the inaugural competition, with further editions continuing through much of the 1980s."
+          ],
+          "images": []
+        },
+        {
+          "heading": "Brunei enters Malaysian football",
+          "date": "1979",
+          "paragraphs": [
+            "Brunei entered the Malaysian football league system as a representative association team. The arrangement provided regular competition against stronger opposition that the small domestic game could not yet provide."
+          ],
+          "images": []
+        },
+        {
+          "heading": "More Borneo Cup titles",
+          "date": "1981 & 1987",
+          "paragraphs": [
+            "Brunei won the Borneo Cup again in 1981 and took its final edition in 1987. All three of Brunei's documented titles were won on home soil."
+          ],
+          "images": []
+        },
+        {
+          "heading": "District winners decide the national title",
+          "date": "1980s",
+          "paragraphs": [
+            "The domestic championship was organised through playoffs between the winners of Brunei-Muara, Belait, Tutong and Temburong. The earliest surviving national honours table begins in 1984."
+          ],
+          "images": [
+            "../assets/brunei/source/HZk0TJpXsAACOnF.jpg"
+          ]
+        },
+        {
+          "heading": "Early national champions",
+          "date": "1984–1993",
+          "paragraphs": [
+            "The Armed Forces won the 1984 President's Cup, followed by national titles for Brunei-Muara, Kota Ranger, Kuala Belait and Muara Stars. Kota Ranger won again in 1993 and represented Brunei in the 1987 and 1994/95 Asian Club Championships."
+          ],
+          "images": []
+        },
+        {
+          "heading": "The representative team develops",
+          "date": "1980s–1990s",
+          "paragraphs": [
+            "Brunei's representative team became an established participant in Malaysian football. Usually among the outsiders, it nevertheless developed an increasingly experienced generation of local players."
+          ],
+          "images": []
+        },
+        {
+          "heading": "Malaysia Cup glory",
+          "date": "4 December 1999",
+          "paragraphs": [
+            "At Stadium Merdeka, Brunei defeated Sarawak 2–1 in the Malaysia Cup final, Rosli Liman scoring both goals. The triumph belonged to Brunei's association representative team and remains arguably the greatest night in Bruneian football history."
+          ],
+          "images": []
+        },
+        {
+          "heading": "DPMM emerges",
+          "date": "1994 onward",
+          "paragraphs": [
+            "Duli Pengiran Muda Mahkota FC began in 1994 as a college team and developed under the patronage of Crown Prince Al-Muhtadee Billah, who himself played as a goalkeeper."
+          ],
+          "images": []
+        },
+        {
+          "heading": "The B-League",
+          "date": "2002–2004",
+          "paragraphs": [
+            "The B-League replaced the intermittent district playoff system in 2002. DPMM became inaugural champions, Wijaya won in 2003 and DPMM reclaimed the title in 2004."
+          ],
+          "images": []
+        },
+        {
+          "heading": "FA Cup begins",
+          "date": "2002",
+          "paragraphs": [
+            "The national FA Cup also began in 2002, with Wijaya defeating the Armed Forces 1–0 in the first final. DPMM completed a league-and-cup double in 2004."
+          ],
+          "images": []
+        },
+        {
+          "heading": "DPMM in Malaysia",
+          "date": "2005–2007",
+          "paragraphs": [
+            "DPMM entered Malaysian football in 2005, succeeding the representative association team. Promotion from the second tier brought them into the Malaysia Super League, where they finished third in their debut top-flight campaign in 2006/07."
+          ],
+          "images": []
+        },
+        {
+          "heading": "QAF's domestic dynasty",
+          "date": "2005/06–2009/10",
+          "paragraphs": [
+            "With DPMM abroad, QAF FC won three successive completed B-League championships in 2005/06, 2007/08 and 2009/10, also enjoying League Cup and Super Cup success."
+          ],
+          "images": []
+        },
+        {
+          "heading": "Association crisis",
+          "date": "2008–2011",
+          "paragraphs": [
+            "Brunei's authorities deregistered BAFA in November 2008. A replacement FFBD lacked FIFA recognition; FIFA suspended Brunei in September 2009 for government interference. The crisis ended in May 2011 with recognition of the NFABD."
+          ],
+          "images": []
+        },
+        {
+          "heading": "DPMM in Singapore",
+          "date": "2009–2015",
+          "paragraphs": [
+            "DPMM joined Singapore's S.League in 2009 and won the League Cup, but the FIFA suspension forced their withdrawal. They returned in 2012, won further League Cups in 2012 and 2014, and under Steve Kean captured the 2015 S.League championship."
+          ],
+          "images": []
+        },
+        {
+          "heading": "Super League and MS ABDB",
+          "date": "2012/13–2018/19",
+          "paragraphs": [
+            "The Brunei Super League replaced the B-League. Indera won the first two editions in 2012/13 and 2014 before MS ABDB established a dynasty with four consecutive championships from 2015 through 2018/19, including doubles in 2015 and 2016."
+          ],
+          "images": []
+        },
+        {
+          "heading": "DPMM conquer Singapore again",
+          "date": "2019",
+          "paragraphs": [
+            "Under Adrian Pennock, DPMM won the Singapore Premier League for a second time. Andrei Varankou scored 21 league goals."
+          ],
+          "images": []
+        },
+        {
+          "heading": "Pandemic interruption",
+          "date": "2020–2022",
+          "paragraphs": [
+            "COVID-19 disrupted both domestic and overseas competition. Brunei abandoned the 2020 and 2021 league seasons and held no championship in 2022, while travel restrictions also disrupted DPMM."
+          ],
+          "images": []
+        },
+        {
+          "heading": "DPMM return and AFC debut",
+          "date": "2022–2023",
+          "paragraphs": [
+            "DPMM won the 2022 Brunei FA Cup, returned to the Singapore Premier League in 2023 and made their AFC Cup debut that August, losing 2–1 to Yangon United in the qualifying playoff."
+          ],
+          "images": []
+        },
+        {
+          "heading": "Kasuka champions",
+          "date": "2023–2024/25",
+          "paragraphs": [
+            "The domestic league finally resumed in 2023. Kasuka won their first national title and retained it in 2024/25, completing the 13-match campaign unbeaten."
+          ],
+          "images": []
+        },
+        {
+          "heading": "DPMM return to Malaysia",
+          "date": "2025",
+          "paragraphs": [
+            "After more than a decade in Singapore, DPMM returned to the Malaysia Super League. Their reserve side remained active domestically and won the 2025 Brunei FA Cup by beating Indera 2–0."
+          ],
+          "images": []
+        },
+        {
+          "heading": "Indera end Kasuka's run",
+          "date": "2025/26",
+          "paragraphs": [
+            "Indera won the league with ten victories and one draw for 31 points, one ahead of Kasuka despite Kasuka scoring an extraordinary 85 goals in eleven matches."
+          ],
+          "images": []
+        },
+        {
+          "heading": "Kasuka reach the Challenge League",
+          "date": "2026/27",
+          "paragraphs": [
+            "Kasuka beat Timor-Leste's Karketu Dili 2–1 in the AFC Challenge League preliminary round. They then lost to Manila Digger and Shan United but defeated Hang Yuan of Chinese Taipei 2–1, finishing third in the group with three points."
+          ],
+          "images": []
+        },
+        {
+          "heading": "Two DPMM teams, two competitions",
+          "date": "15 December 2026",
+          "paragraphs": [
+            "DPMM's first team sat third in Malaysia's Super League with 22 points from ten games, while the second team led Brunei's championship with a perfect record."
+          ],
+          "images": []
+        }
+      ]
+    },
+    {
+      "id": "major-competitions",
+      "number": "4",
+      "title": "Major competitions",
+      "subtitle": "Super League, FA Cup and an unusual continental-eligibility question",
+      "cards": [
+        {
+          "title": "Brunei Super League",
+          "meta": "13 clubs in 2026/27",
+          "text": "The championship has returned to an extended autumn-to-spring calendar after single-round-robin competitions in the previous two seasons.",
+          "images": [
+            "../assets/brunei/source/HZlDlayWAAAf-Um.png"
+          ]
+        },
+        {
+          "title": "Brunei Premier League",
+          "meta": "Historic second level",
+          "text": "The Premier League historically formed the second national level. Its last documented championship was won by DPMM's reserves in 2018/19; a regular nationwide promotion/relegation system has not since been re-established.",
+          "images": [
+            "../assets/brunei/source/HZlEf38XkAAPChQ.jpg"
+          ]
+        },
+        {
+          "title": "Brunei FA Cup",
+          "meta": "Principal domestic knockout",
+          "text": "The FA Cup is currently restricted to Super League and Premier League teams.",
+          "images": [
+            "../assets/brunei/source/HZlE3uSX0AAGBfZ.png"
+          ]
+        },
+        {
+          "title": "AFC Challenge League berth",
+          "meta": "One preliminary-stage berth in 2026/27",
+          "text": "Brunei receives one Challenge League preliminary-stage berth. DPMM cannot qualify through the Malaysian league, while its reserve side is competing for the Brunei title; the source explicitly notes uncertainty over how the berth would be handled in that scenario.",
+          "images": []
+        },
+        {
+          "title": "Challenge League → Champions League Two → Elite",
+          "meta": "Asian club pathway",
+          "text": "The Challenge League winner and runner-up earn places in the following AFC Champions League Two, whose winner reaches the next AFC Champions League Elite preliminary stage.",
+          "images": [
+            "../assets/brunei/source/HZlHOeOWgAAVjAR.jpg",
+            "../assets/brunei/source/HZlHO6-WsAAA4fs.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "main-clubs",
+      "number": "5",
+      "title": "Main clubs",
+      "subtitle": "DPMM abroad, MS ABDB at home and new contenders",
+      "cards": [
+        {
+          "title": "DPMM FC",
+          "meta": "Brunei · Singapore · Malaysia",
+          "text": "Brunei's most internationally accomplished club: two Bruneian championships, two Singaporean championships and three Singapore League Cups across a competitive history spanning three national systems.",
+          "images": []
+        },
+        {
+          "title": "MS ABDB",
+          "meta": "Royal Brunei Armed Forces · 5 league titles · 7 cups",
+          "text": "The domestic record-holder in the source, with its greatest era between 2015 and 2019.",
+          "images": []
+        },
+        {
+          "title": "Indera SC",
+          "meta": "Founded 1970",
+          "text": "Champions of the first two Brunei Super League editions and again in 2025/26.",
+          "images": []
+        },
+        {
+          "title": "Kasuka FC",
+          "meta": "Established 1993",
+          "text": "Back-to-back champions in 2023 and 2024/25 who then became Brunei's principal recent AFC Challenge League representative.",
+          "images": [
+            "../assets/brunei/source/HZlIcYCXkAAbEgW.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "national-team",
+      "number": "6",
+      "title": "National team",
+      "subtitle": "Borneo roots, rare breakthroughs and a long struggle for regional consistency",
+      "entries": [
+        {
+          "heading": "Modern Asian debut",
+          "date": "1972 Asian Cup qualifying",
+          "paragraphs": [
+            "Brunei's modern Asian international history began with an 8–0 defeat to Malaysia. Further heavy losses to Thailand and Indonesia exposed the gulf to Southeast Asia's established national teams."
+          ],
+          "images": []
+        },
+        {
+          "heading": "SEA Games",
+          "date": "1977",
+          "paragraphs": [
+            "Brunei entered the Southeast Asian Games in Kuala Lumpur and lost all three matches. Participation in Malaysian domestic football from 1979 would subsequently provide valuable competitive experience."
+          ],
+          "images": []
+        },
+        {
+          "heading": "Olympic qualifying breakthroughs",
+          "date": "1980",
+          "paragraphs": [
+            "Despite defeats to stronger opponents, Brunei beat Indonesia 3–2 and the Philippines 2–0 during Olympic qualifying—two remarkable early victories against regional opposition."
+          ],
+          "images": []
+        },
+        {
+          "heading": "SEA Games semi-final",
+          "date": "1983",
+          "paragraphs": [
+            "Brunei beat Burma 2–1, lost narrowly to Thailand and drew Indonesia 1–1 to reach the SEA Games semi-finals. Singapore won 4–0 and Malaysia took the bronze match 5–0, leaving Brunei fourth—their best senior-era SEA Games finish."
+          ],
+          "images": []
+        },
+        {
+          "heading": "First World Cup qualifying campaign",
+          "date": "1985",
+          "paragraphs": [
+            "Brunei entered FIFA World Cup qualifying for the first time, losing all six matches in a group with China, Hong Kong and Macau and conceding 29 goals."
+          ],
+          "images": []
+        },
+        {
+          "heading": "First WCQ goal",
+          "date": "6 April 1985",
+          "paragraphs": [
+            "Zainuddin Kassim scored Brunei's first World Cup qualifying goal in a 5–1 home defeat to Hong Kong."
+          ],
+          "images": []
+        },
+        {
+          "heading": "Late-1980s regional results",
+          "date": "1989",
+          "paragraphs": [
+            "At the SEA Games Brunei lost narrowly to Malaysia before beating the Philippines 2–0."
+          ],
+          "images": []
+        },
+        {
+          "heading": "Historic FIFA ranking peak",
+          "date": "December 1992",
+          "paragraphs": [
+            "Brunei reached 140th in the FIFA ranking, although the early ranking system and much smaller FIFA membership make direct comparisons with modern positions difficult."
+          ],
+          "images": []
+        },
+        {
+          "heading": "First ASEAN Championship finals",
+          "date": "1996",
+          "paragraphs": [
+            "At the inaugural Tiger Cup, Brunei lost to Singapore and Thailand but beat the Philippines 1–0. A defeat to Malaysia completed their first ASEAN Championship finals campaign."
+          ],
+          "images": []
+        },
+        {
+          "heading": "Missed 1998 finals and home SEA Games",
+          "date": "1998–1999",
+          "paragraphs": [
+            "Brunei failed to qualify for the 1998 Tiger Cup. A year later they hosted the SEA Games, drawing 3–3 with Cambodia before losing their remaining group matches."
+          ],
+          "images": []
+        },
+        {
+          "heading": "Malaysia Cup paradox",
+          "date": "1999",
+          "paragraphs": [
+            "The association representative team conquered the Malaysia Cup even though Brunei's national team remained among Southeast Asia's weakest international sides."
+          ],
+          "images": []
+        },
+        {
+          "heading": "Asian Cup and World Cup qualifying return",
+          "date": "2000–2001",
+          "paragraphs": [
+            "Brunei lost all three Asian Cup qualifiers in 2000. Their second World Cup campaign followed in 2001 and included the country's heaviest recognised defeat: 12–0 at home to the United Arab Emirates."
+          ],
+          "images": []
+        },
+        {
+          "heading": "Germany 2006 skipped",
+          "paragraphs": [
+            "Brunei did not enter the 2006 World Cup qualifiers, and the international programme increasingly revolved around Southeast Asian competition."
+          ],
+          "images": []
+        },
+        {
+          "heading": "ASEAN qualifying near-misses",
+          "date": "2007–2008",
+          "paragraphs": [
+            "Brunei beat Timor-Leste 3–2 and drew Cambodia in 2007 qualifying but still missed the finals. In 2008 they drew the Philippines and beat Timor-Leste 4–1, with Shah Razen Said scoring three across the two matches, before elimination again."
+          ],
+          "images": []
+        },
+        {
+          "heading": "Suspension",
+          "date": "2009–2011",
+          "paragraphs": [
+            "After three defeats in 2010 AFC Challenge Cup qualifying, FIFA's September 2009 suspension brought Brunei's senior international programme to an abrupt halt."
+          ],
+          "images": []
+        },
+        {
+          "heading": "Hassanal Bolkiah Trophy",
+          "date": "2012",
+          "paragraphs": [
+            "Youth football offered a major lift: Brunei beat Myanmar 3–2 and Indonesia 2–0 to win the Hassanal Bolkiah Trophy."
+          ],
+          "images": []
+        },
+        {
+          "heading": "Senior return",
+          "date": "2012–2014",
+          "paragraphs": [
+            "The senior team beat Cambodia and Timor-Leste during 2012 ASEAN qualifying but missed the finals. The 2014 qualifiers were worse, with four defeats."
+          ],
+          "images": []
+        },
+        {
+          "heading": "First World Cup qualifying victory",
+          "date": "12 March 2015",
+          "paragraphs": [
+            "Adi Said scored the only goal in Kaohsiung as Brunei beat Chinese Taipei 1–0—Brunei's first-ever World Cup qualifying victory."
+          ],
+          "images": []
+        },
+        {
+          "heading": "Chinese Taipei overturn the tie",
+          "date": "17 March 2015",
+          "paragraphs": [
+            "Around 18,000 spectators gathered at Hassanal Bolkiah National Stadium, but Chinese Taipei won 2–0 and advanced 2–1 on aggregate."
+          ],
+          "images": []
+        },
+        {
+          "heading": "AFC Solidarity Cup breakthrough",
+          "date": "November 2016",
+          "paragraphs": [
+            "Brunei beat Timor-Leste 4–0 through Azwan Ali Rahman, Shah Razen Said and Adi Said, advancing to the semi-finals of the inaugural AFC Solidarity Cup."
+          ],
+          "images": []
+        },
+        {
+          "heading": "One shootout from the final",
+          "date": "2016",
+          "paragraphs": [
+            "Shah Razen gave Brunei the lead against Macau, but the semi-final ended 1–1 and Macau won 4–3 on penalties. Laos then won the bronze match 3–2 despite two Shah Razen goals."
+          ],
+          "images": []
+        },
+        {
+          "heading": "Fourth in Asia's Solidarity Cup",
+          "date": "2016",
+          "paragraphs": [
+            "Fourth place remains Brunei's greatest senior continental achievement."
+          ],
+          "images": []
+        },
+        {
+          "heading": "ASEAN playoff defeat",
+          "date": "2018",
+          "paragraphs": [
+            "After losing 3–1 to Timor-Leste, Najib Tarif scored the winner in the home leg, but Brunei fell just short 3–2 on aggregate."
+          ],
+          "images": []
+        },
+        {
+          "heading": "Mongolia edge the 2022 WCQ tie",
+          "date": "2019",
+          "paragraphs": [
+            "Mongolia won 2–0 in Ulaanbaatar. Razimie Ramlli scored twice as Brunei won the home leg 2–1 in front of more than 17,000 spectators, but Mongolia advanced 3–2 on aggregate."
+          ],
+          "images": []
+        },
+        {
+          "heading": "Return after three years",
+          "date": "2022",
+          "paragraphs": [
+            "Brunei returned with a 3–2 loss to Laos, then beat the same opponent 1–0 six months later through Nazirrudin Ismail."
+          ],
+          "images": []
+        },
+        {
+          "heading": "Back to the ASEAN finals",
+          "date": "November 2022",
+          "paragraphs": [
+            "Brunei beat Timor-Leste 6–2, equalling their record international winning margin. A 1–0 defeat in the return still secured a first ASEAN Championship finals appearance since 1996."
+          ],
+          "images": []
+        },
+        {
+          "heading": "ASEAN Championship 2022",
+          "paragraphs": [
+            "Under Mario Rivera, Brunei lost all four finals matches, scoring twice and conceding 22 goals. Simply returning after 26 years was nonetheless a major milestone."
+          ],
+          "images": []
+        },
+        {
+          "heading": "Indonesia end the 2026 World Cup route",
+          "date": "October 2023",
+          "paragraphs": [
+            "Indonesia won both preliminary-round legs 6–0, eliminating Brunei 12–0 on aggregate."
+          ],
+          "images": []
+        },
+        {
+          "heading": "FIFA Series",
+          "date": "March 2024",
+          "paragraphs": [
+            "Brunei lost 2–0 to Bermuda in Saudi Arabia before beating Vanuatu 3–2 through Syafiq Safiuddin, Ikhwan and Hakeme Yazid Said."
+          ],
+          "images": []
+        },
+        {
+          "heading": "Sri Lanka double",
+          "date": "June 2024",
+          "paragraphs": [
+            "Azwan Ali Rahman scored both winners as Brunei recorded consecutive 1–0 victories over Sri Lanka."
+          ],
+          "images": []
+        },
+        {
+          "heading": "Asian Cup final qualifying stage reached",
+          "date": "September 2024",
+          "paragraphs": [
+            "Brunei beat Macau 3–0 at home and 1–0 away, a 4–0 aggregate victory that secured a place in the final group stage of 2027 Asian Cup qualifying."
+          ],
+          "images": []
+        },
+        {
+          "heading": "Timor-Leste and Russia",
+          "date": "Late 2024",
+          "paragraphs": [
+            "Timor-Leste eliminated Brunei from ASEAN Championship qualifying 1–0 on aggregate. Brunei then travelled to Russia in November and suffered an 11–0 friendly defeat."
+          ],
+          "images": []
+        },
+        {
+          "heading": "Rare Asian Cup qualifying victory",
+          "date": "10 June 2025",
+          "paragraphs": [
+            "After a 5–0 loss to Lebanon, Brunei beat Bhutan 2–1 at the National Stadium."
+          ],
+          "images": []
+        },
+        {
+          "heading": "Asian Cup hopes end",
+          "date": "2025–2026",
+          "paragraphs": [
+            "Consecutive defeats to Yemen, including a 9–0 loss in Kuwait, ended realistic qualification hopes. Further losses to Lebanon and Bhutan left Brunei bottom with three points."
+          ],
+          "images": []
+        },
+        {
+          "heading": "ASEAN 2026 qualifying",
+          "paragraphs": [
+            "Timor-Leste won 3–0 in Bandar Seri Begawan and 3–1 in the return, eliminating Brunei 6–1 on aggregate."
+          ],
+          "images": []
+        },
+        {
+          "heading": "Ali Mustafa takes charge",
+          "date": "June 2026",
+          "paragraphs": [
+            "Former international Ali Mustafa, a member of the 1999 Malaysia Cup-winning generation, inherited the task of rebuilding the national team."
+          ],
+          "images": []
+        },
+        {
+          "heading": "FIFA ASEAN Challenge Cup",
+          "date": "September 2026",
+          "paragraphs": [
+            "Brunei lost 3–1 to Laos and 2–0 to Hong Kong, finishing their group without a point."
+          ],
+          "images": []
+        },
+        {
+          "heading": "King's Cup",
+          "date": "November 2026",
+          "paragraphs": [
+            "Brunei replaced Bahrain at the King's Cup in Thailand, losing 6–0 to the hosts and 7–0 to Oman."
+          ],
+          "images": []
+        },
+        {
+          "heading": "The 2030 cycle",
+          "date": "December 2026",
+          "paragraphs": [
+            "Brunei enter the cycle ranked 196th worldwide and 43rd among FIFA-affiliated AFC members in the source. FIFA lists Helme Panjang as head coach."
+          ],
+          "images": []
+        }
+      ]
+    },
+    {
+      "id": "historical-lineup",
+      "number": "7",
+      "title": "Historical line-up",
+      "subtitle": "The 1999 heroes meet the strongest figures of modern Bruneian football",
+      "intro": "The source calls the selection a 4-4-2, but the listed roles resolve as a 4-3-3: DM–CM–AM behind RW–CF–LW. The page preserves the player list while making that source inconsistency explicit.",
+      "lineup": {
+        "formation": "4-3-3",
+        "image": "../assets/brunei/source/HZl5UALXgAAS20i.jpg",
+        "players": [
+          {
+            "position": "GK",
+            "name": "Wardun Yussof",
+            "years": "2000–2018",
+            "description": "Exceptionally long-serving goalkeeper and a central figure in DPMM's success in Singapore. His longevity and club achievements earn him the shirt.",
+            "image": "../assets/brunei/source/Wardun_Yussof_CFFM.jpg"
+          },
+          {
+            "position": "RB",
+            "name": "Awangku Fakharazzi Hassan",
+            "years": "2012–2024",
+            "description": "Experienced right-back with solid caps and occasional goals during the more competitive modern era.",
+            "image": "../assets/brunei/source/HZl6gODWMAAKRl3.jpg"
+          },
+          {
+            "position": "CB",
+            "name": "Hanif Hamir",
+            "years": "2009–",
+            "description": "A defensive mainstay across several World Cup and ASEAN Championship qualifying campaigns.",
+            "image": "../assets/brunei/source/HZl6k7ZXIAAp81n.jpg"
+          },
+          {
+            "position": "CB",
+            "name": "Liew Chuan Fue",
+            "years": "1980s–2000",
+            "description": "Long-serving defender and captain of the historic 1999 Malaysia Cup-winning side.",
+            "image": "../assets/brunei/source/HZl7INGWQAAaxAd.jpg"
+          },
+          {
+            "position": "LB",
+            "name": "Najib Tarif",
+            "years": "2008–2024",
+            "description": "Experienced and versatile full-back with 30 international appearances in the source.",
+            "image": "../assets/brunei/source/HZl7moHXIAAZdCl.jpg"
+          },
+          {
+            "position": "DM",
+            "name": "Rosmin Kamis",
+            "years": "2000–2016",
+            "description": "Experienced midfielder and influential DPMM captain.",
+            "image": "../assets/brunei/source/HZl8a92WAAEWxJn.jpg"
+          },
+          {
+            "position": "CM",
+            "name": "Azwan Saleh",
+            "years": "2006–2025",
+            "description": "Brunei's recorded appearance leader in the source.",
+            "image": "../assets/brunei/source/HZl8h8wWcAAn-1L.png"
+          },
+          {
+            "position": "AM",
+            "name": "Rosli Liman",
+            "years": "Late 1980s–2000",
+            "description": "Scorer of both goals in the 1999 Malaysia Cup final and one of Brunei's great football heroes.",
+            "image": "../assets/brunei/source/HZl8mZyW0AAhRMk.jpg"
+          },
+          {
+            "position": "RW",
+            "name": "Azwan Ali Rahman",
+            "years": "2012–",
+            "description": "Record international goalscorer in the source and a gifted playmaker.",
+            "image": "../assets/brunei/source/HZl9F0aWIAAJriB.jpg"
+          },
+          {
+            "position": "CF",
+            "name": "Shah Razen Said",
+            "years": "2008–2019",
+            "description": "Prolific striker and Brunei's attacking reference for more than a decade.",
+            "image": "../assets/brunei/source/HZl9KqKXgAAcFaP.jpg"
+          },
+          {
+            "position": "LW",
+            "name": "Adi Said",
+            "years": "2012–",
+            "description": "Technically gifted attacker who scored Brunei's first-ever World Cup qualifying winner.",
+            "image": "../assets/brunei/source/HZl9MhrW8AA8w7i.jpg"
+          }
+        ]
+      },
+      "closing": "Jefry Mohammad, Ibrahim Abu Bakar, Zainuddin Kassim, Ali Momin, Ali Mustafa, Hardi Bujang, Hendra Azam Idris, Razimie Ramlli, Haimie Abdullah, Nurikhwan Othman, Yura Indera Putera and Hakeme Yazid Said are among the notable omissions."
+    },
+    {
+      "id": "records",
+      "number": "8",
+      "title": "Records",
+      "subtitle": "Team, individual and competitive landmarks",
+      "recordGroups": [
+        {
+          "title": "Team records",
+          "items": [
+            "First modern international: Malaysia 8–0 Brunei, 1972 Asian Cup qualifiers.",
+            "Biggest victories: 4–0 and 6–2 v Timor-Leste, 2016 and 2022.",
+            "Heaviest recognised defeat: Brunei 0–12 United Arab Emirates, 14 April 2001.",
+            "Best FIFA ranking: 140th, December 1992."
+          ]
+        },
+        {
+          "title": "Individual records",
+          "items": [
+            "Most recorded caps: Azwan Saleh, 36.",
+            "Most recorded goals: Azwan Ali Rahman, 9.",
+            "First World Cup qualifying scorer: Zainuddin Kassim, 1985.",
+            "First World Cup qualifying victory: 1–0 v Chinese Taipei, 12 March 2015."
+          ]
+        },
+        {
+          "title": "Competitive records",
+          "items": [
+            "World Cup appearances: 0.",
+            "Asian Cup appearances: 0.",
+            "AFC Solidarity Cup: 4th, 2016.",
+            "ASEAN Championship: group stage, 1996 & 2022.",
+            "SEA Games: 4th, 1983.",
+            "Borneo Cup: champions 1968, 1981 & 1987."
+          ]
+        }
+      ],
+      "images": []
+    },
+    {
+      "id": "notable-stadiums",
+      "number": "9",
+      "title": "Notable stadiums",
+      "subtitle": "The national arena, Track & Field complex, Berakas and historic Seria",
+      "cards": [
+        {
+          "title": "Stadium Negara Hassanal Bolkiah",
+          "meta": "Opened 23 September 1983 · ~28,000",
+          "text": "Opened with a match between Brunei and Sheffield United. It remains the country's largest stadium and the symbolic home of Bruneian football.",
+          "images": []
+        },
+        {
+          "title": "Track & Field Sports Complex",
+          "meta": "Major alternative international venue",
+          "text": "The venue staged Brunei's spectacular 6–2 win over Timor-Leste in November 2022, paving the way for their first ASEAN Championship finals appearance in 26 years.",
+          "images": []
+        },
+        {
+          "title": "Kompleks Sukan Berakas",
+          "meta": "~700 capacity",
+          "text": "A smaller established football venue that also hosted matches during the 1999 SEA Games.",
+          "images": []
+        },
+        {
+          "title": "Brunei Shell Recreation Club",
+          "meta": "Seria · football heartland",
+          "text": "Its grounds represent the historic centre of football in the oil district and hosted Brunei's documented 3–1 victory over Kuching in January 1960.",
+          "images": []
+        }
+      ]
+    },
+    {
+      "id": "road-2030",
+      "number": "10",
+      "title": "2030 FIFA World Cup road",
+      "subtitle": "In contention",
+      "entries": [
+        {
+          "heading": "Opening preliminary stage is highly probable",
+          "paragraphs": [
+            "Brunei is not qualified. The revised AFC calendar in the source provisionally places the opening preliminary matches on 24 and 29 March 2027. Brunei's low FIFA ranking makes participation at this stage highly probable."
+          ],
+          "images": []
+        }
+      ]
+    }
+  ]
+}

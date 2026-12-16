@@ -1,0 +1,11 @@
+{
+  "name": "Brunei",
+  "associationName": "Football Association of Brunei Darussalam",
+  "code": "BRU",
+  "flag": "🇧🇳",
+  "confederation": "afc",
+  "status": "active",
+  "logo": "./assets/logos/afc/024.webp",
+  "page": "./associations/brunei.html",
+  "note": "In contention for qualification to the 2030 FIFA World Cup."
+}
