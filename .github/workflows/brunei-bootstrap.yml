@@ -34,7 +34,7 @@ jobs:
               base64.b64decode(Path("brunei-page-nologo.zip.b64").read_text().strip())
           )
           PY
-          unzip -o brunei-page-nologo.zip -d .
+          unzip -o brunei-page-nologo.zip -d . || [ "$?" -eq 2 ]
           rm -rf __pycache__
 
       - name: Install dependencies
